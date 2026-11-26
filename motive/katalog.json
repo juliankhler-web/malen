@@ -6,9 +6,10 @@
   "bereich": "Savanne",
   "zeichenstil": "Foto",
   "malstil": "gemalt",
-  "stilName": "Gemalt",
+  "ansicht": "echt",
+  "stilName": "Foto",
   "datei": "motive/001.jpg?v=ce790578",
-  "vorschau": "motive/stil/001.jpg",
+  "vorschau": "motive/klein/001.jpg",
   "preisSterne": 0
  },
  {
@@ -17,14 +18,12 @@
   "kategorie": "Tiere",
   "bereich": "Savanne",
   "zeichenstil": "Foto",
-  "malstil": "lowpoly",
-  "stilName": "Dreiecke",
+  "malstil": "gemalt",
+  "ansicht": "echt",
+  "stilName": "Foto",
   "datei": "motive/002.jpg?v=132d91d7",
-  "vorschau": "motive/stil/002.jpg",
-  "preisSterne": 0,
-  "stufenAus": [
-   "wenig"
-  ]
+  "vorschau": "motive/klein/002.jpg",
+  "preisSterne": 0
  },
  {
   "id": "003",
@@ -33,9 +32,10 @@
   "bereich": "Savanne",
   "zeichenstil": "Foto",
   "malstil": "gemalt",
-  "stilName": "Gemalt",
+  "ansicht": "echt",
+  "stilName": "Foto",
   "datei": "motive/003.jpg?v=e3a7fc25",
-  "vorschau": "motive/stil/003.jpg",
+  "vorschau": "motive/klein/003.jpg",
   "preisSterne": 0
  },
  {
@@ -44,14 +44,12 @@
   "kategorie": "Tiere",
   "bereich": "Savanne",
   "zeichenstil": "Foto",
-  "malstil": "mosaik",
-  "stilName": "Mosaik",
+  "malstil": "gemalt",
+  "ansicht": "echt",
+  "stilName": "Foto",
   "datei": "motive/004.jpg?v=50005a37",
-  "vorschau": "motive/stil/004.jpg",
-  "preisSterne": 20,
-  "stufenAus": [
-   "wenig"
-  ]
+  "vorschau": "motive/klein/004.jpg",
+  "preisSterne": 20
  },
  {
   "id": "005",
@@ -59,14 +57,12 @@
   "kategorie": "Tiere",
   "bereich": "Savanne",
   "zeichenstil": "Foto",
-  "malstil": "lowpoly",
-  "stilName": "Dreiecke",
+  "malstil": "gemalt",
+  "ansicht": "echt",
+  "stilName": "Foto",
   "datei": "motive/005.jpg?v=9fc17a65",
-  "vorschau": "motive/stil/005.jpg",
-  "preisSterne": 30,
-  "stufenAus": [
-   "wenig"
-  ]
+  "vorschau": "motive/klein/005.jpg",
+  "preisSterne": 30
  },
  {
   "id": "006",
@@ -75,9 +71,10 @@
   "bereich": "Savanne",
   "zeichenstil": "Foto",
   "malstil": "gemalt",
-  "stilName": "Gemalt",
+  "ansicht": "echt",
+  "stilName": "Foto",
   "datei": "motive/006.jpg?v=fa40f585",
-  "vorschau": "motive/stil/006.jpg",
+  "vorschau": "motive/klein/006.jpg",
   "preisSterne": 40
  },
  {
@@ -86,14 +83,12 @@
   "kategorie": "Tiere",
   "bereich": "Savanne",
   "zeichenstil": "Foto",
-  "malstil": "mosaik",
-  "stilName": "Mosaik",
+  "malstil": "gemalt",
+  "ansicht": "echt",
+  "stilName": "Foto",
   "datei": "motive/007.jpg?v=f756371a",
-  "vorschau": "motive/stil/007.jpg",
-  "preisSterne": 50,
-  "stufenAus": [
-   "wenig"
-  ]
+  "vorschau": "motive/klein/007.jpg",
+  "preisSterne": 50
  },
  {
   "id": "008",
@@ -101,14 +96,12 @@
   "kategorie": "Tiere",
   "bereich": "Savanne",
   "zeichenstil": "Foto",
-  "malstil": "lowpoly",
-  "stilName": "Dreiecke",
+  "malstil": "gemalt",
+  "ansicht": "echt",
+  "stilName": "Foto",
   "datei": "motive/008.jpg?v=4592c303",
-  "vorschau": "motive/stil/008.jpg",
-  "preisSterne": 60,
-  "stufenAus": [
-   "wenig"
-  ]
+  "vorschau": "motive/klein/008.jpg",
+  "preisSterne": 60
  },
  {
   "id": "009",
@@ -117,10 +110,11 @@
   "bereich": "Savanne",
   "zeichenstil": "Foto",
   "malstil": "gemalt",
-  "stilName": "Gemalt",
+  "ansicht": "echt",
+  "stilName": "Foto",
   "datei": "motive/009.jpg?v=2d697ee0",
-  "vorschau": "motive/stil/009.jpg",
-  "preisSterne": 70
+  "vorschau": "motive/klein/009.jpg",
+  "preisSterne": 60
  },
  {
   "id": "010",
@@ -128,14 +122,12 @@
   "kategorie": "Tiere",
   "bereich": "Savanne",
   "zeichenstil": "Foto",
-  "malstil": "mosaik",
-  "stilName": "Mosaik",
+  "malstil": "gemalt",
+  "ansicht": "echt",
+  "stilName": "Foto",
   "datei": "motive/010.jpg?v=e4d4ac32",
-  "vorschau": "motive/stil/010.jpg",
-  "preisSterne": 80,
-  "stufenAus": [
-   "wenig"
-  ]
+  "vorschau": "motive/klein/010.jpg",
+  "preisSterne": 60
  },
  {
   "id": "011",
@@ -143,11 +135,15 @@
   "kategorie": "Tiere",
   "bereich": "Savanne",
   "zeichenstil": "Foto",
-  "malstil": "gemalt",
-  "stilName": "Gemalt",
+  "malstil": "mosaik",
+  "ansicht": "flach",
+  "stilName": "Mosaik",
   "datei": "motive/011.jpg?v=a0e5db14",
   "vorschau": "motive/stil/011.jpg",
-  "preisSterne": 90
+  "preisSterne": 60,
+  "stufenAus": [
+   "wenig"
+  ]
  },
  {
   "id": "012",
@@ -156,10 +152,11 @@
   "bereich": "Savanne",
   "zeichenstil": "Foto",
   "malstil": "gemalt",
-  "stilName": "Gemalt",
+  "ansicht": "echt",
+  "stilName": "Foto",
   "datei": "motive/012.jpg?v=6f8b52a3",
-  "vorschau": "motive/stil/012.jpg",
-  "preisSterne": 100
+  "vorschau": "motive/klein/012.jpg",
+  "preisSterne": 60
  },
  {
   "id": "013",
@@ -167,14 +164,12 @@
   "kategorie": "Tiere",
   "bereich": "Savanne",
   "zeichenstil": "Foto",
-  "malstil": "pixel",
-  "stilName": "Kästchen",
+  "malstil": "gemalt",
+  "ansicht": "echt",
+  "stilName": "Foto",
   "datei": "motive/013.jpg?v=1990a764",
-  "vorschau": "motive/stil/013.jpg",
-  "preisSterne": 110,
-  "stufenAus": [
-   "wenig"
-  ]
+  "vorschau": "motive/klein/013.jpg",
+  "preisSterne": 60
  },
  {
   "id": "014",
@@ -182,11 +177,15 @@
   "kategorie": "Tiere",
   "bereich": "Savanne",
   "zeichenstil": "Foto",
-  "malstil": "gemalt",
-  "stilName": "Gemalt",
+  "malstil": "lowpoly",
+  "ansicht": "flach",
+  "stilName": "Dreiecke",
   "datei": "motive/014.jpg?v=10c216cb",
   "vorschau": "motive/stil/014.jpg",
-  "preisSterne": 120
+  "preisSterne": 60,
+  "stufenAus": [
+   "wenig"
+  ]
  },
  {
   "id": "015",
@@ -194,11 +193,15 @@
   "kategorie": "Tiere",
   "bereich": "Savanne",
   "zeichenstil": "Foto",
-  "malstil": "gemalt",
-  "stilName": "Gemalt",
+  "malstil": "pixel",
+  "ansicht": "flach",
+  "stilName": "Kästchen",
   "datei": "motive/015.jpg?v=26f6b2d4",
   "vorschau": "motive/stil/015.jpg",
-  "preisSterne": 120
+  "preisSterne": 60,
+  "stufenAus": [
+   "wenig"
+  ]
  },
  {
   "id": "016",
@@ -206,11 +209,12 @@
   "kategorie": "Tiere",
   "bereich": "Dschungel",
   "zeichenstil": "Foto",
-  "malstil": "pixel",
-  "stilName": "Kästchen",
+  "malstil": "mosaik",
+  "ansicht": "flach",
+  "stilName": "Mosaik",
   "datei": "motive/016.jpg?v=d2dc891a",
   "vorschau": "motive/stil/016.jpg",
-  "preisSterne": 120,
+  "preisSterne": 60,
   "stufenAus": [
    "wenig"
   ]
@@ -222,10 +226,11 @@
   "bereich": "Dschungel",
   "zeichenstil": "Foto",
   "malstil": "gemalt",
-  "stilName": "Gemalt",
+  "ansicht": "echt",
+  "stilName": "Foto",
   "datei": "motive/017.jpg?v=049f241a",
-  "vorschau": "motive/stil/017.jpg",
-  "preisSterne": 120
+  "vorschau": "motive/klein/017.jpg",
+  "preisSterne": 60
  },
  {
   "id": "018",
@@ -234,10 +239,11 @@
   "bereich": "Dschungel",
   "zeichenstil": "Foto",
   "malstil": "gemalt",
-  "stilName": "Gemalt",
+  "ansicht": "echt",
+  "stilName": "Foto",
   "datei": "motive/018.jpg?v=7e3eb025",
-  "vorschau": "motive/stil/018.jpg",
-  "preisSterne": 120
+  "vorschau": "motive/klein/018.jpg",
+  "preisSterne": 60
  },
  {
   "id": "019",
@@ -246,10 +252,11 @@
   "bereich": "Dschungel",
   "zeichenstil": "Foto",
   "malstil": "pixel",
+  "ansicht": "flach",
   "stilName": "Kästchen",
   "datei": "motive/019.jpg?v=51446b33",
   "vorschau": "motive/stil/019.jpg",
-  "preisSterne": 120,
+  "preisSterne": 60,
   "stufenAus": [
    "wenig"
   ]
@@ -260,11 +267,15 @@
   "kategorie": "Tiere",
   "bereich": "Dschungel",
   "zeichenstil": "Foto",
-  "malstil": "gemalt",
-  "stilName": "Gemalt",
+  "malstil": "mosaik",
+  "ansicht": "flach",
+  "stilName": "Mosaik",
   "datei": "motive/020.jpg?v=53f3681f",
   "vorschau": "motive/stil/020.jpg",
-  "preisSterne": 120
+  "preisSterne": 60,
+  "stufenAus": [
+   "wenig"
+  ]
  },
  {
   "id": "021",
@@ -273,10 +284,11 @@
   "bereich": "Dschungel",
   "zeichenstil": "Foto",
   "malstil": "gemalt",
-  "stilName": "Gemalt",
+  "ansicht": "echt",
+  "stilName": "Foto",
   "datei": "motive/021.jpg?v=47bbd39f",
-  "vorschau": "motive/stil/021.jpg",
-  "preisSterne": 120
+  "vorschau": "motive/klein/021.jpg",
+  "preisSterne": 60
  },
  {
   "id": "022",
@@ -284,14 +296,12 @@
   "kategorie": "Tiere",
   "bereich": "Dschungel",
   "zeichenstil": "Foto",
-  "malstil": "lowpoly",
-  "stilName": "Dreiecke",
+  "malstil": "gemalt",
+  "ansicht": "echt",
+  "stilName": "Foto",
   "datei": "motive/022.jpg?v=8638dba0",
-  "vorschau": "motive/stil/022.jpg",
-  "preisSterne": 120,
-  "stufenAus": [
-   "wenig"
-  ]
+  "vorschau": "motive/klein/022.jpg",
+  "preisSterne": 60
  },
  {
   "id": "023",
@@ -299,11 +309,15 @@
   "kategorie": "Tiere",
   "bereich": "Dschungel",
   "zeichenstil": "Foto",
-  "malstil": "gemalt",
-  "stilName": "Gemalt",
+  "malstil": "mosaik",
+  "ansicht": "flach",
+  "stilName": "Mosaik",
   "datei": "motive/023.jpg?v=37a0f1e0",
   "vorschau": "motive/stil/023.jpg",
-  "preisSterne": 120
+  "preisSterne": 60,
+  "stufenAus": [
+   "wenig"
+  ]
  },
  {
   "id": "024",
@@ -311,14 +325,12 @@
   "kategorie": "Tiere",
   "bereich": "Dschungel",
   "zeichenstil": "Foto",
-  "malstil": "mosaik",
-  "stilName": "Mosaik",
+  "malstil": "gemalt",
+  "ansicht": "echt",
+  "stilName": "Foto",
   "datei": "motive/024.jpg?v=b00f7465",
-  "vorschau": "motive/stil/024.jpg",
-  "preisSterne": 120,
-  "stufenAus": [
-   "wenig"
-  ]
+  "vorschau": "motive/klein/024.jpg",
+  "preisSterne": 60
  },
  {
   "id": "025",
@@ -326,14 +338,12 @@
   "kategorie": "Tiere",
   "bereich": "Dschungel",
   "zeichenstil": "Foto",
-  "malstil": "lowpoly",
-  "stilName": "Dreiecke",
+  "malstil": "gemalt",
+  "ansicht": "echt",
+  "stilName": "Foto",
   "datei": "motive/025.jpg?v=a7b66828",
-  "vorschau": "motive/stil/025.jpg",
-  "preisSterne": 120,
-  "stufenAus": [
-   "wenig"
-  ]
+  "vorschau": "motive/klein/025.jpg",
+  "preisSterne": 60
  },
  {
   "id": "026",
@@ -342,10 +352,11 @@
   "bereich": "Dschungel",
   "zeichenstil": "Foto",
   "malstil": "gemalt",
-  "stilName": "Gemalt",
+  "ansicht": "echt",
+  "stilName": "Foto",
   "datei": "motive/026.jpg?v=02a448da",
-  "vorschau": "motive/stil/026.jpg",
-  "preisSterne": 120
+  "vorschau": "motive/klein/026.jpg",
+  "preisSterne": 60
  },
  {
   "id": "027",
@@ -353,14 +364,12 @@
   "kategorie": "Tiere",
   "bereich": "Dschungel",
   "zeichenstil": "Foto",
-  "malstil": "mosaik",
-  "stilName": "Mosaik",
+  "malstil": "gemalt",
+  "ansicht": "echt",
+  "stilName": "Foto",
   "datei": "motive/027.jpg?v=9ecbc236",
-  "vorschau": "motive/stil/027.jpg",
-  "preisSterne": 120,
-  "stufenAus": [
-   "wenig"
-  ]
+  "vorschau": "motive/klein/027.jpg",
+  "preisSterne": 60
  },
  {
   "id": "028",
@@ -368,11 +377,12 @@
   "kategorie": "Tiere",
   "bereich": "Dschungel",
   "zeichenstil": "Foto",
-  "malstil": "lowpoly",
-  "stilName": "Dreiecke",
+  "malstil": "pixel",
+  "ansicht": "flach",
+  "stilName": "Kästchen",
   "datei": "motive/028.jpg?v=3765f295",
   "vorschau": "motive/stil/028.jpg",
-  "preisSterne": 120,
+  "preisSterne": 60,
   "stufenAus": [
    "wenig"
   ]
@@ -383,11 +393,15 @@
   "kategorie": "Tiere",
   "bereich": "Dschungel",
   "zeichenstil": "Foto",
-  "malstil": "gemalt",
-  "stilName": "Gemalt",
+  "malstil": "lowpoly",
+  "ansicht": "flach",
+  "stilName": "Dreiecke",
   "datei": "motive/029.jpg?v=84666be2",
   "vorschau": "motive/stil/029.jpg",
-  "preisSterne": 120
+  "preisSterne": 60,
+  "stufenAus": [
+   "wenig"
+  ]
  },
  {
   "id": "030",
@@ -395,14 +409,12 @@
   "kategorie": "Tiere",
   "bereich": "Dschungel",
   "zeichenstil": "Foto",
-  "malstil": "mosaik",
-  "stilName": "Mosaik",
+  "malstil": "gemalt",
+  "ansicht": "echt",
+  "stilName": "Foto",
   "datei": "motive/030.jpg?v=3bdee20c",
-  "vorschau": "motive/stil/030.jpg",
-  "preisSterne": 120,
-  "stufenAus": [
-   "wenig"
-  ]
+  "vorschau": "motive/klein/030.jpg",
+  "preisSterne": 60
  },
  {
   "id": "031",
@@ -411,9 +423,10 @@
   "bereich": "Insekten & Schmetterlinge",
   "zeichenstil": "Foto",
   "malstil": "gemalt",
-  "stilName": "Gemalt",
+  "ansicht": "echt",
+  "stilName": "Foto",
   "datei": "motive/031.jpg?v=dfeb3141",
-  "vorschau": "motive/stil/031.jpg",
+  "vorschau": "motive/klein/031.jpg",
   "preisSterne": 0
  },
  {
@@ -423,9 +436,10 @@
   "bereich": "Insekten & Schmetterlinge",
   "zeichenstil": "Foto",
   "malstil": "gemalt",
-  "stilName": "Gemalt",
+  "ansicht": "echt",
+  "stilName": "Foto",
   "datei": "motive/032.jpg?v=412a8288",
-  "vorschau": "motive/stil/032.jpg",
+  "vorschau": "motive/klein/032.jpg",
   "preisSterne": 0
  },
  {
@@ -434,14 +448,12 @@
   "kategorie": "Insekten",
   "bereich": "Insekten & Schmetterlinge",
   "zeichenstil": "Foto",
-  "malstil": "pixel",
-  "stilName": "Kästchen",
+  "malstil": "gemalt",
+  "ansicht": "echt",
+  "stilName": "Foto",
   "datei": "motive/033.jpg?v=178e4c50",
-  "vorschau": "motive/stil/033.jpg",
-  "preisSterne": 0,
-  "stufenAus": [
-   "wenig"
-  ]
+  "vorschau": "motive/klein/033.jpg",
+  "preisSterne": 0
  },
  {
   "id": "034",
@@ -449,11 +461,15 @@
   "kategorie": "Insekten",
   "bereich": "Insekten & Schmetterlinge",
   "zeichenstil": "Foto",
-  "malstil": "gemalt",
-  "stilName": "Gemalt",
+  "malstil": "pixel",
+  "ansicht": "flach",
+  "stilName": "Kästchen",
   "datei": "motive/034.jpg?v=3eebad07",
   "vorschau": "motive/stil/034.jpg",
-  "preisSterne": 20
+  "preisSterne": 20,
+  "stufenAus": [
+   "wenig"
+  ]
  },
  {
   "id": "035",
@@ -462,9 +478,10 @@
   "bereich": "Insekten & Schmetterlinge",
   "zeichenstil": "Foto",
   "malstil": "gemalt",
-  "stilName": "Gemalt",
+  "ansicht": "echt",
+  "stilName": "Foto",
   "datei": "motive/035.jpg?v=3a8f138f",
-  "vorschau": "motive/stil/035.jpg",
+  "vorschau": "motive/klein/035.jpg",
   "preisSterne": 30
  },
  {
@@ -473,14 +490,12 @@
   "kategorie": "Insekten",
   "bereich": "Insekten & Schmetterlinge",
   "zeichenstil": "Foto",
-  "malstil": "pixel",
-  "stilName": "Kästchen",
+  "malstil": "gemalt",
+  "ansicht": "echt",
+  "stilName": "Foto",
   "datei": "motive/036.jpg?v=2f1aa455",
-  "vorschau": "motive/stil/036.jpg",
-  "preisSterne": 40,
-  "stufenAus": [
-   "wenig"
-  ]
+  "vorschau": "motive/klein/036.jpg",
+  "preisSterne": 40
  },
  {
   "id": "037",
@@ -489,9 +504,10 @@
   "bereich": "Insekten & Schmetterlinge",
   "zeichenstil": "Foto",
   "malstil": "gemalt",
-  "stilName": "Gemalt",
+  "ansicht": "echt",
+  "stilName": "Foto",
   "datei": "motive/037.jpg?v=231e7400",
-  "vorschau": "motive/stil/037.jpg",
+  "vorschau": "motive/klein/037.jpg",
   "preisSterne": 50
  },
  {
@@ -501,9 +517,10 @@
   "bereich": "Insekten & Schmetterlinge",
   "zeichenstil": "Foto",
   "malstil": "gemalt",
-  "stilName": "Gemalt",
+  "ansicht": "echt",
+  "stilName": "Foto",
   "datei": "motive/038.jpg?v=76a91403",
-  "vorschau": "motive/stil/038.jpg",
+  "vorschau": "motive/klein/038.jpg",
   "preisSterne": 60
  },
  {
@@ -512,14 +529,12 @@
   "kategorie": "Insekten",
   "bereich": "Insekten & Schmetterlinge",
   "zeichenstil": "Foto",
-  "malstil": "pixel",
-  "stilName": "Kästchen",
+  "malstil": "gemalt",
+  "ansicht": "echt",
+  "stilName": "Foto",
   "datei": "motive/039.jpg?v=52fb9b1c",
-  "vorschau": "motive/stil/039.jpg",
-  "preisSterne": 70,
-  "stufenAus": [
-   "wenig"
-  ]
+  "vorschau": "motive/klein/039.jpg",
+  "preisSterne": 60
  },
  {
   "id": "040",
@@ -528,10 +543,11 @@
   "bereich": "Insekten & Schmetterlinge",
   "zeichenstil": "Foto",
   "malstil": "gemalt",
-  "stilName": "Gemalt",
+  "ansicht": "echt",
+  "stilName": "Foto",
   "datei": "motive/040.jpg?v=ee5b4103",
-  "vorschau": "motive/stil/040.jpg",
-  "preisSterne": 80
+  "vorschau": "motive/klein/040.jpg",
+  "preisSterne": 60
  },
  {
   "id": "041",
@@ -540,10 +556,11 @@
   "bereich": "Insekten & Schmetterlinge",
   "zeichenstil": "Foto",
   "malstil": "gemalt",
-  "stilName": "Gemalt",
+  "ansicht": "echt",
+  "stilName": "Foto",
   "datei": "motive/041.jpg?v=fb21d548",
-  "vorschau": "motive/stil/041.jpg",
-  "preisSterne": 90
+  "vorschau": "motive/klein/041.jpg",
+  "preisSterne": 60
  },
  {
   "id": "042",
@@ -551,14 +568,12 @@
   "kategorie": "Insekten",
   "bereich": "Insekten & Schmetterlinge",
   "zeichenstil": "Foto",
-  "malstil": "lowpoly",
-  "stilName": "Dreiecke",
+  "malstil": "gemalt",
+  "ansicht": "echt",
+  "stilName": "Foto",
   "datei": "motive/042.jpg?v=ab69fd31",
-  "vorschau": "motive/stil/042.jpg",
-  "preisSterne": 100,
-  "stufenAus": [
-   "wenig"
-  ]
+  "vorschau": "motive/klein/042.jpg",
+  "preisSterne": 60
  },
  {
   "id": "043",
@@ -567,10 +582,11 @@
   "bereich": "Insekten & Schmetterlinge",
   "zeichenstil": "Foto",
   "malstil": "gemalt",
-  "stilName": "Gemalt",
+  "ansicht": "echt",
+  "stilName": "Foto",
   "datei": "motive/043.jpg?v=d0d27106",
-  "vorschau": "motive/stil/043.jpg",
-  "preisSterne": 110
+  "vorschau": "motive/klein/043.jpg",
+  "preisSterne": 60
  },
  {
   "id": "044",
@@ -578,14 +594,12 @@
   "kategorie": "Insekten",
   "bereich": "Insekten & Schmetterlinge",
   "zeichenstil": "Foto",
-  "malstil": "mosaik",
-  "stilName": "Mosaik",
+  "malstil": "gemalt",
+  "ansicht": "flach",
+  "stilName": "Farbflächen",
   "datei": "motive/044.jpg?v=12e777f5",
   "vorschau": "motive/stil/044.jpg",
-  "preisSterne": 120,
-  "stufenAus": [
-   "wenig"
-  ]
+  "preisSterne": 60
  },
  {
   "id": "045",
@@ -593,14 +607,12 @@
   "kategorie": "Insekten",
   "bereich": "Insekten & Schmetterlinge",
   "zeichenstil": "Foto",
-  "malstil": "lowpoly",
-  "stilName": "Dreiecke",
+  "malstil": "gemalt",
+  "ansicht": "echt",
+  "stilName": "Foto",
   "datei": "motive/045.jpg?v=fd9b951e",
-  "vorschau": "motive/stil/045.jpg",
-  "preisSterne": 120,
-  "stufenAus": [
-   "wenig"
-  ]
+  "vorschau": "motive/klein/045.jpg",
+  "preisSterne": 60
  },
  {
   "id": "046",
@@ -609,9 +621,10 @@
   "bereich": "Meer",
   "zeichenstil": "Foto",
   "malstil": "gemalt",
-  "stilName": "Gemalt",
+  "ansicht": "echt",
+  "stilName": "Foto",
   "datei": "motive/046.jpg?v=7e66e57c",
-  "vorschau": "motive/stil/046.jpg",
+  "vorschau": "motive/klein/046.jpg",
   "preisSterne": 0
  },
  {
@@ -620,14 +633,12 @@
   "kategorie": "Meer",
   "bereich": "Meer",
   "zeichenstil": "Foto",
-  "malstil": "mosaik",
-  "stilName": "Mosaik",
+  "malstil": "gemalt",
+  "ansicht": "echt",
+  "stilName": "Foto",
   "datei": "motive/047.jpg?v=fd9cbfa0",
-  "vorschau": "motive/stil/047.jpg",
-  "preisSterne": 0,
-  "stufenAus": [
-   "wenig"
-  ]
+  "vorschau": "motive/klein/047.jpg",
+  "preisSterne": 0
  },
  {
   "id": "048",
@@ -635,14 +646,12 @@
   "kategorie": "Meer",
   "bereich": "Meer",
   "zeichenstil": "Foto",
-  "malstil": "lowpoly",
-  "stilName": "Dreiecke",
+  "malstil": "gemalt",
+  "ansicht": "echt",
+  "stilName": "Foto",
   "datei": "motive/048.jpg?v=14036ec6",
-  "vorschau": "motive/stil/048.jpg",
-  "preisSterne": 0,
-  "stufenAus": [
-   "wenig"
-  ]
+  "vorschau": "motive/klein/048.jpg",
+  "preisSterne": 0
  },
  {
   "id": "049",
@@ -650,11 +659,15 @@
   "kategorie": "Meer",
   "bereich": "Meer",
   "zeichenstil": "Foto",
-  "malstil": "gemalt",
-  "stilName": "Gemalt",
+  "malstil": "lowpoly",
+  "ansicht": "flach",
+  "stilName": "Dreiecke",
   "datei": "motive/049.jpg?v=912a11ab",
   "vorschau": "motive/stil/049.jpg",
-  "preisSterne": 20
+  "preisSterne": 20,
+  "stufenAus": [
+   "wenig"
+  ]
  },
  {
   "id": "050",
@@ -662,8 +675,9 @@
   "kategorie": "Meer",
   "bereich": "Meer",
   "zeichenstil": "Foto",
-  "malstil": "mosaik",
-  "stilName": "Mosaik",
+  "malstil": "pixel",
+  "ansicht": "flach",
+  "stilName": "Kästchen",
   "datei": "motive/050.jpg?v=0d83041a",
   "vorschau": "motive/stil/050.jpg",
   "preisSterne": 30,
@@ -678,9 +692,10 @@
   "bereich": "Meer",
   "zeichenstil": "Foto",
   "malstil": "gemalt",
-  "stilName": "Gemalt",
+  "ansicht": "echt",
+  "stilName": "Foto",
   "datei": "motive/051.jpg?v=f8d109be",
-  "vorschau": "motive/stil/051.jpg",
+  "vorschau": "motive/klein/051.jpg",
   "preisSterne": 40
  },
  {
@@ -690,9 +705,10 @@
   "bereich": "Meer",
   "zeichenstil": "Foto",
   "malstil": "gemalt",
-  "stilName": "Gemalt",
+  "ansicht": "echt",
+  "stilName": "Foto",
   "datei": "motive/052.jpg?v=fde24b3e",
-  "vorschau": "motive/stil/052.jpg",
+  "vorschau": "motive/klein/052.jpg",
   "preisSterne": 50
  },
  {
@@ -701,10 +717,11 @@
   "kategorie": "Meer",
   "bereich": "Meer",
   "zeichenstil": "Foto",
-  "malstil": "pixel",
-  "stilName": "Kästchen",
+  "malstil": "gemalt",
+  "ansicht": "echt",
+  "stilName": "Foto",
   "datei": "motive/053.jpg?v=9b20f2c7",
-  "vorschau": "motive/stil/053.jpg",
+  "vorschau": "motive/klein/053.jpg",
   "preisSterne": 60
  },
  {
@@ -714,10 +731,11 @@
   "bereich": "Meer",
   "zeichenstil": "Foto",
   "malstil": "gemalt",
-  "stilName": "Gemalt",
+  "ansicht": "echt",
+  "stilName": "Foto",
   "datei": "motive/054.jpg?v=abb80c6d",
-  "vorschau": "motive/stil/054.jpg",
-  "preisSterne": 70
+  "vorschau": "motive/klein/054.jpg",
+  "preisSterne": 60
  },
  {
   "id": "055",
@@ -726,10 +744,11 @@
   "bereich": "Meer",
   "zeichenstil": "Foto",
   "malstil": "gemalt",
-  "stilName": "Gemalt",
+  "ansicht": "echt",
+  "stilName": "Foto",
   "datei": "motive/055.jpg?v=e029e765",
-  "vorschau": "motive/stil/055.jpg",
-  "preisSterne": 80
+  "vorschau": "motive/klein/055.jpg",
+  "preisSterne": 60
  },
  {
   "id": "056",
@@ -737,14 +756,12 @@
   "kategorie": "Meer",
   "bereich": "Meer",
   "zeichenstil": "Foto",
-  "malstil": "pixel",
-  "stilName": "Kästchen",
+  "malstil": "gemalt",
+  "ansicht": "echt",
+  "stilName": "Foto",
   "datei": "motive/056.jpg?v=beec4cc9",
-  "vorschau": "motive/stil/056.jpg",
-  "preisSterne": 90,
-  "stufenAus": [
-   "wenig"
-  ]
+  "vorschau": "motive/klein/056.jpg",
+  "preisSterne": 60
  },
  {
   "id": "057",
@@ -753,10 +770,11 @@
   "bereich": "Meer",
   "zeichenstil": "Foto",
   "malstil": "gemalt",
-  "stilName": "Gemalt",
+  "ansicht": "echt",
+  "stilName": "Foto",
   "datei": "motive/057.jpg?v=ac93c4d8",
-  "vorschau": "motive/stil/057.jpg",
-  "preisSterne": 100
+  "vorschau": "motive/klein/057.jpg",
+  "preisSterne": 60
  },
  {
   "id": "058",
@@ -765,10 +783,11 @@
   "bereich": "Meer",
   "zeichenstil": "Foto",
   "malstil": "gemalt",
-  "stilName": "Gemalt",
+  "ansicht": "echt",
+  "stilName": "Foto",
   "datei": "motive/058.jpg?v=26dcc44f",
-  "vorschau": "motive/stil/058.jpg",
-  "preisSterne": 110
+  "vorschau": "motive/klein/058.jpg",
+  "preisSterne": 60
  },
  {
   "id": "059",
@@ -776,14 +795,12 @@
   "kategorie": "Meer",
   "bereich": "Meer",
   "zeichenstil": "Foto",
-  "malstil": "pixel",
-  "stilName": "Kästchen",
+  "malstil": "gemalt",
+  "ansicht": "flach",
+  "stilName": "Farbflächen",
   "datei": "motive/059.jpg?v=d55353aa",
   "vorschau": "motive/stil/059.jpg",
-  "preisSterne": 120,
-  "stufenAus": [
-   "wenig"
-  ]
+  "preisSterne": 60
  },
  {
   "id": "060",
@@ -791,11 +808,15 @@
   "kategorie": "Meer",
   "bereich": "Meer",
   "zeichenstil": "Foto",
-  "malstil": "gemalt",
-  "stilName": "Gemalt",
+  "malstil": "mosaik",
+  "ansicht": "flach",
+  "stilName": "Mosaik",
   "datei": "motive/060.jpg?v=7b1c5320",
   "vorschau": "motive/stil/060.jpg",
-  "preisSterne": 120
+  "preisSterne": 60,
+  "stufenAus": [
+   "wenig"
+  ]
  },
  {
   "id": "061",
@@ -804,10 +825,11 @@
   "bereich": "Polar & Berge",
   "zeichenstil": "Foto",
   "malstil": "gemalt",
-  "stilName": "Gemalt",
+  "ansicht": "echt",
+  "stilName": "Foto",
   "datei": "motive/061.jpg?v=7cb19895",
-  "vorschau": "motive/stil/061.jpg",
-  "preisSterne": 120
+  "vorschau": "motive/klein/061.jpg",
+  "preisSterne": 60
  },
  {
   "id": "062",
@@ -815,14 +837,12 @@
   "kategorie": "Tiere",
   "bereich": "Polar & Berge",
   "zeichenstil": "Foto",
-  "malstil": "lowpoly",
-  "stilName": "Dreiecke",
+  "malstil": "gemalt",
+  "ansicht": "echt",
+  "stilName": "Foto",
   "datei": "motive/062.jpg?v=8aff9347",
-  "vorschau": "motive/stil/062.jpg",
-  "preisSterne": 120,
-  "stufenAus": [
-   "wenig"
-  ]
+  "vorschau": "motive/klein/062.jpg",
+  "preisSterne": 60
  },
  {
   "id": "063",
@@ -831,10 +851,11 @@
   "bereich": "Polar & Berge",
   "zeichenstil": "Foto",
   "malstil": "gemalt",
-  "stilName": "Gemalt",
+  "ansicht": "flach",
+  "stilName": "Farbflächen",
   "datei": "motive/063.jpg?v=72c32ae8",
   "vorschau": "motive/stil/063.jpg",
-  "preisSterne": 120
+  "preisSterne": 60
  },
  {
   "id": "064",
@@ -842,11 +863,12 @@
   "kategorie": "Tiere",
   "bereich": "Polar & Berge",
   "zeichenstil": "Foto",
-  "malstil": "mosaik",
-  "stilName": "Mosaik",
+  "malstil": "pixel",
+  "ansicht": "flach",
+  "stilName": "Kästchen",
   "datei": "motive/064.jpg?v=553f983d",
   "vorschau": "motive/stil/064.jpg",
-  "preisSterne": 120,
+  "preisSterne": 60,
   "stufenAus": [
    "wenig"
   ]
@@ -857,14 +879,12 @@
   "kategorie": "Tiere",
   "bereich": "Polar & Berge",
   "zeichenstil": "Foto",
-  "malstil": "lowpoly",
-  "stilName": "Dreiecke",
+  "malstil": "gemalt",
+  "ansicht": "echt",
+  "stilName": "Foto",
   "datei": "motive/065.jpg?v=5935d640",
-  "vorschau": "motive/stil/065.jpg",
-  "preisSterne": 120,
-  "stufenAus": [
-   "wenig"
-  ]
+  "vorschau": "motive/klein/065.jpg",
+  "preisSterne": 60
  },
  {
   "id": "066",
@@ -873,10 +893,11 @@
   "bereich": "Polar & Berge",
   "zeichenstil": "Foto",
   "malstil": "gemalt",
-  "stilName": "Gemalt",
+  "ansicht": "echt",
+  "stilName": "Foto",
   "datei": "motive/066.jpg?v=05b26d2f",
-  "vorschau": "motive/stil/066.jpg",
-  "preisSterne": 120
+  "vorschau": "motive/klein/066.jpg",
+  "preisSterne": 60
  },
  {
   "id": "067",
@@ -884,14 +905,12 @@
   "kategorie": "Tiere",
   "bereich": "Polar & Berge",
   "zeichenstil": "Foto",
-  "malstil": "mosaik",
-  "stilName": "Mosaik",
+  "malstil": "gemalt",
+  "ansicht": "echt",
+  "stilName": "Foto",
   "datei": "motive/067.jpg?v=7e7fa63c",
-  "vorschau": "motive/stil/067.jpg",
-  "preisSterne": 120,
-  "stufenAus": [
-   "wenig"
-  ]
+  "vorschau": "motive/klein/067.jpg",
+  "preisSterne": 60
  },
  {
   "id": "068",
@@ -899,14 +918,12 @@
   "kategorie": "Tiere",
   "bereich": "Polar & Berge",
   "zeichenstil": "Foto",
-  "malstil": "lowpoly",
-  "stilName": "Dreiecke",
+  "malstil": "gemalt",
+  "ansicht": "echt",
+  "stilName": "Foto",
   "datei": "motive/068.jpg?v=b69565a4",
-  "vorschau": "motive/stil/068.jpg",
-  "preisSterne": 120,
-  "stufenAus": [
-   "wenig"
-  ]
+  "vorschau": "motive/klein/068.jpg",
+  "preisSterne": 60
  },
  {
   "id": "069",
@@ -915,10 +932,11 @@
   "bereich": "Polar & Berge",
   "zeichenstil": "Foto",
   "malstil": "gemalt",
-  "stilName": "Gemalt",
+  "ansicht": "echt",
+  "stilName": "Foto",
   "datei": "motive/069.jpg?v=793e3713",
-  "vorschau": "motive/stil/069.jpg",
-  "preisSterne": 120
+  "vorschau": "motive/klein/069.jpg",
+  "preisSterne": 60
  },
  {
   "id": "070",
@@ -926,14 +944,12 @@
   "kategorie": "Tiere",
   "bereich": "Polar & Berge",
   "zeichenstil": "Foto",
-  "malstil": "mosaik",
-  "stilName": "Mosaik",
+  "malstil": "gemalt",
+  "ansicht": "echt",
+  "stilName": "Foto",
   "datei": "motive/070.jpg?v=143bd3a7",
-  "vorschau": "motive/stil/070.jpg",
-  "preisSterne": 120,
-  "stufenAus": [
-   "wenig"
-  ]
+  "vorschau": "motive/klein/070.jpg",
+  "preisSterne": 60
  },
  {
   "id": "071",
@@ -942,10 +958,11 @@
   "bereich": "Wald",
   "zeichenstil": "Foto",
   "malstil": "gemalt",
-  "stilName": "Gemalt",
+  "ansicht": "echt",
+  "stilName": "Foto",
   "datei": "motive/071.jpg?v=12c504f5",
-  "vorschau": "motive/stil/071.jpg",
-  "preisSterne": 120
+  "vorschau": "motive/klein/071.jpg",
+  "preisSterne": 60
  },
  {
   "id": "072",
@@ -954,10 +971,11 @@
   "bereich": "Wald",
   "zeichenstil": "Foto",
   "malstil": "gemalt",
-  "stilName": "Gemalt",
+  "ansicht": "echt",
+  "stilName": "Foto",
   "datei": "motive/072.jpg?v=4fe7b22e",
-  "vorschau": "motive/stil/072.jpg",
-  "preisSterne": 120
+  "vorschau": "motive/klein/072.jpg",
+  "preisSterne": 60
  },
  {
   "id": "073",
@@ -965,14 +983,12 @@
   "kategorie": "Tiere",
   "bereich": "Wald",
   "zeichenstil": "Foto",
-  "malstil": "pixel",
-  "stilName": "Kästchen",
+  "malstil": "gemalt",
+  "ansicht": "echt",
+  "stilName": "Foto",
   "datei": "motive/073.jpg?v=cf1e409b",
-  "vorschau": "motive/stil/073.jpg",
-  "preisSterne": 120,
-  "stufenAus": [
-   "wenig"
-  ]
+  "vorschau": "motive/klein/073.jpg",
+  "preisSterne": 60
  },
  {
   "id": "074",
@@ -981,10 +997,11 @@
   "bereich": "Wald",
   "zeichenstil": "Foto",
   "malstil": "gemalt",
-  "stilName": "Gemalt",
+  "ansicht": "echt",
+  "stilName": "Foto",
   "datei": "motive/074.jpg?v=f903d373",
-  "vorschau": "motive/stil/074.jpg",
-  "preisSterne": 120
+  "vorschau": "motive/klein/074.jpg",
+  "preisSterne": 60
  },
  {
   "id": "075",
@@ -993,10 +1010,11 @@
   "bereich": "Wald",
   "zeichenstil": "Foto",
   "malstil": "gemalt",
-  "stilName": "Gemalt",
+  "ansicht": "echt",
+  "stilName": "Foto",
   "datei": "motive/075.jpg?v=4cab5b87",
-  "vorschau": "motive/stil/075.jpg",
-  "preisSterne": 120
+  "vorschau": "motive/klein/075.jpg",
+  "preisSterne": 60
  },
  {
   "id": "076",
@@ -1004,14 +1022,12 @@
   "kategorie": "Tiere",
   "bereich": "Wald",
   "zeichenstil": "Foto",
-  "malstil": "pixel",
-  "stilName": "Kästchen",
+  "malstil": "gemalt",
+  "ansicht": "echt",
+  "stilName": "Foto",
   "datei": "motive/076.jpg?v=f350eeaa",
-  "vorschau": "motive/stil/076.jpg",
-  "preisSterne": 120,
-  "stufenAus": [
-   "wenig"
-  ]
+  "vorschau": "motive/klein/076.jpg",
+  "preisSterne": 60
  },
  {
   "id": "077",
@@ -1020,10 +1036,11 @@
   "bereich": "Wald",
   "zeichenstil": "Foto",
   "malstil": "gemalt",
-  "stilName": "Gemalt",
+  "ansicht": "echt",
+  "stilName": "Foto",
   "datei": "motive/077.jpg?v=264f4dee",
-  "vorschau": "motive/stil/077.jpg",
-  "preisSterne": 120
+  "vorschau": "motive/klein/077.jpg",
+  "preisSterne": 60
  },
  {
   "id": "078",
@@ -1032,10 +1049,11 @@
   "bereich": "Wald",
   "zeichenstil": "Foto",
   "malstil": "gemalt",
-  "stilName": "Gemalt",
+  "ansicht": "flach",
+  "stilName": "Farbflächen",
   "datei": "motive/078.jpg?v=a9baa1aa",
   "vorschau": "motive/stil/078.jpg",
-  "preisSterne": 120
+  "preisSterne": 60
  },
  {
   "id": "079",
@@ -1043,14 +1061,12 @@
   "kategorie": "Tiere",
   "bereich": "Wald",
   "zeichenstil": "Foto",
-  "malstil": "pixel",
-  "stilName": "Kästchen",
+  "malstil": "gemalt",
+  "ansicht": "echt",
+  "stilName": "Foto",
   "datei": "motive/079.jpg?v=22a80d81",
-  "vorschau": "motive/stil/079.jpg",
-  "preisSterne": 120,
-  "stufenAus": [
-   "wenig"
-  ]
+  "vorschau": "motive/klein/079.jpg",
+  "preisSterne": 60
  },
  {
   "id": "080",
@@ -1059,10 +1075,11 @@
   "bereich": "Wald",
   "zeichenstil": "Foto",
   "malstil": "gemalt",
-  "stilName": "Gemalt",
+  "ansicht": "flach",
+  "stilName": "Farbflächen",
   "datei": "motive/080.jpg?v=013b150b",
   "vorschau": "motive/stil/080.jpg",
-  "preisSterne": 120
+  "preisSterne": 60
  },
  {
   "id": "081",
@@ -1071,10 +1088,11 @@
   "bereich": "Bauernhof",
   "zeichenstil": "Foto",
   "malstil": "gemalt",
-  "stilName": "Gemalt",
+  "ansicht": "echt",
+  "stilName": "Foto",
   "datei": "motive/081.jpg?v=cdbfadcd",
-  "vorschau": "motive/stil/081.jpg",
-  "preisSterne": 120
+  "vorschau": "motive/klein/081.jpg",
+  "preisSterne": 60
  },
  {
   "id": "082",
@@ -1082,14 +1100,12 @@
   "kategorie": "Tiere",
   "bereich": "Bauernhof",
   "zeichenstil": "Foto",
-  "malstil": "lowpoly",
-  "stilName": "Dreiecke",
+  "malstil": "gemalt",
+  "ansicht": "echt",
+  "stilName": "Foto",
   "datei": "motive/082.jpg?v=034de29e",
-  "vorschau": "motive/stil/082.jpg",
-  "preisSterne": 120,
-  "stufenAus": [
-   "wenig"
-  ]
+  "vorschau": "motive/klein/082.jpg",
+  "preisSterne": 60
  },
  {
   "id": "083",
@@ -1098,10 +1114,11 @@
   "bereich": "Bauernhof",
   "zeichenstil": "Foto",
   "malstil": "gemalt",
-  "stilName": "Gemalt",
+  "ansicht": "echt",
+  "stilName": "Foto",
   "datei": "motive/083.jpg?v=65cc5b3b",
-  "vorschau": "motive/stil/083.jpg",
-  "preisSterne": 120
+  "vorschau": "motive/klein/083.jpg",
+  "preisSterne": 60
  },
  {
   "id": "084",
@@ -1109,14 +1126,12 @@
   "kategorie": "Tiere",
   "bereich": "Bauernhof",
   "zeichenstil": "Foto",
-  "malstil": "mosaik",
-  "stilName": "Mosaik",
+  "malstil": "gemalt",
+  "ansicht": "echt",
+  "stilName": "Foto",
   "datei": "motive/084.jpg?v=93f36aa7",
-  "vorschau": "motive/stil/084.jpg",
-  "preisSterne": 120,
-  "stufenAus": [
-   "wenig"
-  ]
+  "vorschau": "motive/klein/084.jpg",
+  "preisSterne": 60
  },
  {
   "id": "085",
@@ -1124,14 +1139,12 @@
   "kategorie": "Tiere",
   "bereich": "Bauernhof",
   "zeichenstil": "Foto",
-  "malstil": "lowpoly",
-  "stilName": "Dreiecke",
+  "malstil": "gemalt",
+  "ansicht": "flach",
+  "stilName": "Farbflächen",
   "datei": "motive/085.jpg?v=d27d91ea",
   "vorschau": "motive/stil/085.jpg",
-  "preisSterne": 120,
-  "stufenAus": [
-   "wenig"
-  ]
+  "preisSterne": 60
  },
  {
   "id": "086",
@@ -1139,11 +1152,15 @@
   "kategorie": "Tiere",
   "bereich": "Bauernhof",
   "zeichenstil": "Foto",
-  "malstil": "gemalt",
-  "stilName": "Gemalt",
+  "malstil": "pixel",
+  "ansicht": "flach",
+  "stilName": "Kästchen",
   "datei": "motive/086.jpg?v=0486037f",
   "vorschau": "motive/stil/086.jpg",
-  "preisSterne": 120
+  "preisSterne": 60,
+  "stufenAus": [
+   "wenig"
+  ]
  },
  {
   "id": "087",
@@ -1151,14 +1168,12 @@
   "kategorie": "Tiere",
   "bereich": "Bauernhof",
   "zeichenstil": "Foto",
-  "malstil": "mosaik",
-  "stilName": "Mosaik",
+  "malstil": "gemalt",
+  "ansicht": "echt",
+  "stilName": "Foto",
   "datei": "motive/087.jpg?v=12c03489",
-  "vorschau": "motive/stil/087.jpg",
-  "preisSterne": 120,
-  "stufenAus": [
-   "wenig"
-  ]
+  "vorschau": "motive/klein/087.jpg",
+  "preisSterne": 60
  },
  {
   "id": "088",
@@ -1166,14 +1181,12 @@
   "kategorie": "Tiere",
   "bereich": "Bauernhof",
   "zeichenstil": "Foto",
-  "malstil": "lowpoly",
-  "stilName": "Dreiecke",
+  "malstil": "gemalt",
+  "ansicht": "echt",
+  "stilName": "Foto",
   "datei": "motive/088.jpg?v=18115e00",
-  "vorschau": "motive/stil/088.jpg",
-  "preisSterne": 120,
-  "stufenAus": [
-   "wenig"
-  ]
+  "vorschau": "motive/klein/088.jpg",
+  "preisSterne": 60
  },
  {
   "id": "089",
@@ -1182,10 +1195,11 @@
   "bereich": "Bauernhof",
   "zeichenstil": "Foto",
   "malstil": "gemalt",
-  "stilName": "Gemalt",
+  "ansicht": "echt",
+  "stilName": "Foto",
   "datei": "motive/089.jpg?v=b6c41bb0",
-  "vorschau": "motive/stil/089.jpg",
-  "preisSterne": 120
+  "vorschau": "motive/klein/089.jpg",
+  "preisSterne": 60
  },
  {
   "id": "090",
@@ -1193,11 +1207,12 @@
   "kategorie": "Tiere",
   "bereich": "Bauernhof",
   "zeichenstil": "Foto",
-  "malstil": "mosaik",
-  "stilName": "Mosaik",
+  "malstil": "lowpoly",
+  "ansicht": "flach",
+  "stilName": "Dreiecke",
   "datei": "motive/090.jpg?v=f8eeeffb",
   "vorschau": "motive/stil/090.jpg",
-  "preisSterne": 120,
+  "preisSterne": 60,
   "stufenAus": [
    "wenig"
   ]
@@ -1209,10 +1224,11 @@
   "bereich": "Haustiere",
   "zeichenstil": "Foto",
   "malstil": "gemalt",
-  "stilName": "Gemalt",
+  "ansicht": "echt",
+  "stilName": "Foto",
   "datei": "motive/091.jpg?v=6787f3ba",
-  "vorschau": "motive/stil/091.jpg",
-  "preisSterne": 120
+  "vorschau": "motive/klein/091.jpg",
+  "preisSterne": 60
  },
  {
   "id": "092",
@@ -1221,10 +1237,11 @@
   "bereich": "Haustiere",
   "zeichenstil": "Foto",
   "malstil": "gemalt",
-  "stilName": "Gemalt",
+  "ansicht": "flach",
+  "stilName": "Farbflächen",
   "datei": "motive/092.jpg?v=ffd9dac3",
   "vorschau": "motive/stil/092.jpg",
-  "preisSterne": 120
+  "preisSterne": 60
  },
  {
   "id": "093",
@@ -1232,14 +1249,12 @@
   "kategorie": "Tiere",
   "bereich": "Haustiere",
   "zeichenstil": "Foto",
-  "malstil": "pixel",
-  "stilName": "Kästchen",
+  "malstil": "gemalt",
+  "ansicht": "echt",
+  "stilName": "Foto",
   "datei": "motive/093.jpg?v=cece406c",
-  "vorschau": "motive/stil/093.jpg",
-  "preisSterne": 120,
-  "stufenAus": [
-   "wenig"
-  ]
+  "vorschau": "motive/klein/093.jpg",
+  "preisSterne": 60
  },
  {
   "id": "094",
@@ -1248,10 +1263,11 @@
   "bereich": "Haustiere",
   "zeichenstil": "Foto",
   "malstil": "gemalt",
-  "stilName": "Gemalt",
+  "ansicht": "echt",
+  "stilName": "Foto",
   "datei": "motive/094.jpg?v=d6a953a6",
-  "vorschau": "motive/stil/094.jpg",
-  "preisSterne": 120
+  "vorschau": "motive/klein/094.jpg",
+  "preisSterne": 60
  },
  {
   "id": "095",
@@ -1260,10 +1276,11 @@
   "bereich": "Haustiere",
   "zeichenstil": "Foto",
   "malstil": "gemalt",
-  "stilName": "Gemalt",
+  "ansicht": "echt",
+  "stilName": "Foto",
   "datei": "motive/095.jpg?v=4f3cea0f",
-  "vorschau": "motive/stil/095.jpg",
-  "preisSterne": 120
+  "vorschau": "motive/klein/095.jpg",
+  "preisSterne": 60
  },
  {
   "id": "096",
@@ -1271,14 +1288,12 @@
   "kategorie": "Tiere",
   "bereich": "Haustiere",
   "zeichenstil": "Foto",
-  "malstil": "pixel",
-  "stilName": "Kästchen",
+  "malstil": "gemalt",
+  "ansicht": "echt",
+  "stilName": "Foto",
   "datei": "motive/096.jpg?v=710ee58d",
-  "vorschau": "motive/stil/096.jpg",
-  "preisSterne": 120,
-  "stufenAus": [
-   "wenig"
-  ]
+  "vorschau": "motive/klein/096.jpg",
+  "preisSterne": 60
  },
  {
   "id": "097",
@@ -1287,10 +1302,11 @@
   "bereich": "Haustiere",
   "zeichenstil": "Foto",
   "malstil": "gemalt",
-  "stilName": "Gemalt",
+  "ansicht": "echt",
+  "stilName": "Foto",
   "datei": "motive/097.jpg?v=27208335",
-  "vorschau": "motive/stil/097.jpg",
-  "preisSterne": 120
+  "vorschau": "motive/klein/097.jpg",
+  "preisSterne": 60
  },
  {
   "id": "098",
@@ -1299,10 +1315,11 @@
   "bereich": "Haustiere",
   "zeichenstil": "Foto",
   "malstil": "gemalt",
-  "stilName": "Gemalt",
+  "ansicht": "echt",
+  "stilName": "Foto",
   "datei": "motive/098.jpg?v=3581bcfb",
-  "vorschau": "motive/stil/098.jpg",
-  "preisSterne": 120
+  "vorschau": "motive/klein/098.jpg",
+  "preisSterne": 60
  },
  {
   "id": "099",
@@ -1310,14 +1327,12 @@
   "kategorie": "Tiere",
   "bereich": "Haustiere",
   "zeichenstil": "Foto",
-  "malstil": "pixel",
-  "stilName": "Kästchen",
+  "malstil": "gemalt",
+  "ansicht": "echt",
+  "stilName": "Foto",
   "datei": "motive/099.jpg?v=14b2155c",
-  "vorschau": "motive/stil/099.jpg",
-  "preisSterne": 120,
-  "stufenAus": [
-   "wenig"
-  ]
+  "vorschau": "motive/klein/099.jpg",
+  "preisSterne": 60
  },
  {
   "id": "100",
@@ -1326,10 +1341,11 @@
   "bereich": "Haustiere",
   "zeichenstil": "Foto",
   "malstil": "gemalt",
-  "stilName": "Gemalt",
+  "ansicht": "echt",
+  "stilName": "Foto",
   "datei": "motive/100.jpg?v=75581d19",
-  "vorschau": "motive/stil/100.jpg",
-  "preisSterne": 120
+  "vorschau": "motive/klein/100.jpg",
+  "preisSterne": 60
  },
  {
   "id": "101",
@@ -1338,9 +1354,10 @@
   "bereich": "Prinzessinnen & Burgen",
   "zeichenstil": "Märchen",
   "malstil": "gemalt",
+  "ansicht": "echt",
   "stilName": "Märchen",
   "datei": "motive/101.jpg?v=02534a3a",
-  "vorschau": "motive/stil/101.jpg",
+  "vorschau": "motive/klein/101.jpg",
   "preisSterne": 0
  },
  {
@@ -1350,9 +1367,10 @@
   "bereich": "Prinzessinnen & Burgen",
   "zeichenstil": "Märchen",
   "malstil": "gemalt",
+  "ansicht": "echt",
   "stilName": "Märchen",
   "datei": "motive/102.jpg?v=4e1a9af7",
-  "vorschau": "motive/stil/102.jpg",
+  "vorschau": "motive/klein/102.jpg",
   "preisSterne": 0
  },
  {
@@ -1362,9 +1380,10 @@
   "bereich": "Prinzessinnen & Burgen",
   "zeichenstil": "Märchen",
   "malstil": "gemalt",
+  "ansicht": "echt",
   "stilName": "Märchen",
   "datei": "motive/103.jpg?v=3287cfeb",
-  "vorschau": "motive/stil/103.jpg",
+  "vorschau": "motive/klein/103.jpg",
   "preisSterne": 0
  },
  {
@@ -1374,9 +1393,10 @@
   "bereich": "Prinzessinnen & Burgen",
   "zeichenstil": "Märchen",
   "malstil": "gemalt",
+  "ansicht": "echt",
   "stilName": "Märchen",
   "datei": "motive/104.jpg?v=5f6476b5",
-  "vorschau": "motive/stil/104.jpg",
+  "vorschau": "motive/klein/104.jpg",
   "preisSterne": 20
  },
  {
@@ -1386,9 +1406,10 @@
   "bereich": "Prinzessinnen & Burgen",
   "zeichenstil": "Märchen",
   "malstil": "gemalt",
+  "ansicht": "echt",
   "stilName": "Märchen",
   "datei": "motive/105.jpg?v=6851749b",
-  "vorschau": "motive/stil/105.jpg",
+  "vorschau": "motive/klein/105.jpg",
   "preisSterne": 30
  },
  {
@@ -1397,11 +1418,15 @@
   "kategorie": "Fantasy",
   "bereich": "Prinzessinnen & Burgen",
   "zeichenstil": "Märchen",
-  "malstil": "gemalt",
-  "stilName": "Märchen",
+  "malstil": "lowpoly",
+  "ansicht": "flach",
+  "stilName": "Dreiecke",
   "datei": "motive/106.jpg?v=e6c8eac9",
   "vorschau": "motive/stil/106.jpg",
-  "preisSterne": 40
+  "preisSterne": 40,
+  "stufenAus": [
+   "wenig"
+  ]
  },
  {
   "id": "107",
@@ -1410,9 +1435,10 @@
   "bereich": "Prinzessinnen & Burgen",
   "zeichenstil": "Märchen",
   "malstil": "gemalt",
+  "ansicht": "echt",
   "stilName": "Märchen",
   "datei": "motive/107.jpg?v=90915443",
-  "vorschau": "motive/stil/107.jpg",
+  "vorschau": "motive/klein/107.jpg",
   "preisSterne": 50
  },
  {
@@ -1422,9 +1448,10 @@
   "bereich": "Prinzessinnen & Burgen",
   "zeichenstil": "Märchen",
   "malstil": "gemalt",
+  "ansicht": "echt",
   "stilName": "Märchen",
   "datei": "motive/108.jpg?v=f2be5411",
-  "vorschau": "motive/stil/108.jpg",
+  "vorschau": "motive/klein/108.jpg",
   "preisSterne": 60
  },
  {
@@ -1434,10 +1461,11 @@
   "bereich": "Prinzessinnen & Burgen",
   "zeichenstil": "Märchen",
   "malstil": "gemalt",
+  "ansicht": "echt",
   "stilName": "Märchen",
   "datei": "motive/109.jpg?v=8a2b9fbe",
-  "vorschau": "motive/stil/109.jpg",
-  "preisSterne": 70
+  "vorschau": "motive/klein/109.jpg",
+  "preisSterne": 60
  },
  {
   "id": "110",
@@ -1446,10 +1474,11 @@
   "bereich": "Prinzessinnen & Burgen",
   "zeichenstil": "Märchen",
   "malstil": "gemalt",
+  "ansicht": "echt",
   "stilName": "Märchen",
   "datei": "motive/110.jpg?v=996b848c",
-  "vorschau": "motive/stil/110.jpg",
-  "preisSterne": 80
+  "vorschau": "motive/klein/110.jpg",
+  "preisSterne": 60
  },
  {
   "id": "111",
@@ -1457,14 +1486,12 @@
   "kategorie": "Fantasy",
   "bereich": "Prinzessinnen & Burgen",
   "zeichenstil": "Märchen",
-  "malstil": "mosaik",
-  "stilName": "Mosaik",
+  "malstil": "gemalt",
+  "ansicht": "echt",
+  "stilName": "Märchen",
   "datei": "motive/111.jpg?v=0faaf19f",
-  "vorschau": "motive/stil/111.jpg",
-  "preisSterne": 90,
-  "stufenAus": [
-   "wenig"
-  ]
+  "vorschau": "motive/klein/111.jpg",
+  "preisSterne": 60
  },
  {
   "id": "112",
@@ -1473,10 +1500,11 @@
   "bereich": "Prinzessinnen & Burgen",
   "zeichenstil": "Märchen",
   "malstil": "gemalt",
+  "ansicht": "echt",
   "stilName": "Märchen",
   "datei": "motive/112.jpg?v=5b9bbdbb",
-  "vorschau": "motive/stil/112.jpg",
-  "preisSterne": 100
+  "vorschau": "motive/klein/112.jpg",
+  "preisSterne": 60
  },
  {
   "id": "113",
@@ -1485,10 +1513,11 @@
   "bereich": "Prinzessinnen & Burgen",
   "zeichenstil": "Märchen",
   "malstil": "gemalt",
+  "ansicht": "echt",
   "stilName": "Märchen",
   "datei": "motive/113.jpg?v=1e082176",
-  "vorschau": "motive/stil/113.jpg",
-  "preisSterne": 110
+  "vorschau": "motive/klein/113.jpg",
+  "preisSterne": 60
  },
  {
   "id": "114",
@@ -1496,14 +1525,12 @@
   "kategorie": "Fantasy",
   "bereich": "Prinzessinnen & Burgen",
   "zeichenstil": "Märchen",
-  "malstil": "mosaik",
-  "stilName": "Mosaik",
+  "malstil": "gemalt",
+  "ansicht": "echt",
+  "stilName": "Märchen",
   "datei": "motive/114.jpg?v=00c535fd",
-  "vorschau": "motive/stil/114.jpg",
-  "preisSterne": 120,
-  "stufenAus": [
-   "wenig"
-  ]
+  "vorschau": "motive/klein/114.jpg",
+  "preisSterne": 60
  },
  {
   "id": "115",
@@ -1511,11 +1538,15 @@
   "kategorie": "Fantasy",
   "bereich": "Prinzessinnen & Burgen",
   "zeichenstil": "Märchen",
-  "malstil": "gemalt",
-  "stilName": "Märchen",
+  "malstil": "pixel",
+  "ansicht": "flach",
+  "stilName": "Kästchen",
   "datei": "motive/115.jpg?v=c0c27173",
   "vorschau": "motive/stil/115.jpg",
-  "preisSterne": 120
+  "preisSterne": 60,
+  "stufenAus": [
+   "wenig"
+  ]
  },
  {
   "id": "116",
@@ -1523,11 +1554,15 @@
   "kategorie": "Fantasy",
   "bereich": "Prinzessinnen & Burgen",
   "zeichenstil": "Märchen",
-  "malstil": "gemalt",
-  "stilName": "Märchen",
+  "malstil": "mosaik",
+  "ansicht": "flach",
+  "stilName": "Mosaik",
   "datei": "motive/116.jpg?v=bf8538d4",
   "vorschau": "motive/stil/116.jpg",
-  "preisSterne": 120
+  "preisSterne": 60,
+  "stufenAus": [
+   "wenig"
+  ]
  },
  {
   "id": "117",
@@ -1535,14 +1570,12 @@
   "kategorie": "Fantasy",
   "bereich": "Prinzessinnen & Burgen",
   "zeichenstil": "Märchen",
-  "malstil": "mosaik",
-  "stilName": "Mosaik",
+  "malstil": "gemalt",
+  "ansicht": "echt",
+  "stilName": "Märchen",
   "datei": "motive/117.jpg?v=33f4001b",
-  "vorschau": "motive/stil/117.jpg",
-  "preisSterne": 120,
-  "stufenAus": [
-   "wenig"
-  ]
+  "vorschau": "motive/klein/117.jpg",
+  "preisSterne": 60
  },
  {
   "id": "118",
@@ -1551,10 +1584,11 @@
   "bereich": "Prinzessinnen & Burgen",
   "zeichenstil": "Märchen",
   "malstil": "gemalt",
+  "ansicht": "echt",
   "stilName": "Märchen",
   "datei": "motive/118.jpg?v=840e68c5",
-  "vorschau": "motive/stil/118.jpg",
-  "preisSterne": 120
+  "vorschau": "motive/klein/118.jpg",
+  "preisSterne": 60
  },
  {
   "id": "119",
@@ -1563,10 +1597,11 @@
   "bereich": "Prinzessinnen & Burgen",
   "zeichenstil": "Märchen",
   "malstil": "gemalt",
+  "ansicht": "echt",
   "stilName": "Märchen",
   "datei": "motive/119.jpg?v=6f51e5a5",
-  "vorschau": "motive/stil/119.jpg",
-  "preisSterne": 120
+  "vorschau": "motive/klein/119.jpg",
+  "preisSterne": 60
  },
  {
   "id": "120",
@@ -1575,10 +1610,11 @@
   "bereich": "Prinzessinnen & Burgen",
   "zeichenstil": "Märchen",
   "malstil": "gemalt",
+  "ansicht": "echt",
   "stilName": "Märchen",
   "datei": "motive/120.jpg?v=cc7c70c0",
-  "vorschau": "motive/stil/120.jpg",
-  "preisSterne": 120
+  "vorschau": "motive/klein/120.jpg",
+  "preisSterne": 60
  },
  {
   "id": "121",
@@ -1587,9 +1623,10 @@
   "bereich": "Blumen",
   "zeichenstil": "Foto",
   "malstil": "gemalt",
-  "stilName": "Gemalt",
+  "ansicht": "echt",
+  "stilName": "Foto",
   "datei": "motive/121.jpg?v=fbdb8218",
-  "vorschau": "motive/stil/121.jpg",
+  "vorschau": "motive/klein/121.jpg",
   "preisSterne": 0
  },
  {
@@ -1598,14 +1635,12 @@
   "kategorie": "Blumen",
   "bereich": "Blumen",
   "zeichenstil": "Foto",
-  "malstil": "lowpoly",
-  "stilName": "Dreiecke",
+  "malstil": "gemalt",
+  "ansicht": "echt",
+  "stilName": "Foto",
   "datei": "motive/122.jpg?v=56475ac9",
-  "vorschau": "motive/stil/122.jpg",
-  "preisSterne": 0,
-  "stufenAus": [
-   "wenig"
-  ]
+  "vorschau": "motive/klein/122.jpg",
+  "preisSterne": 0
  },
  {
   "id": "123",
@@ -1614,9 +1649,10 @@
   "bereich": "Blumen",
   "zeichenstil": "Foto",
   "malstil": "gemalt",
-  "stilName": "Gemalt",
+  "ansicht": "echt",
+  "stilName": "Foto",
   "datei": "motive/123.jpg?v=4923d245",
-  "vorschau": "motive/stil/123.jpg",
+  "vorschau": "motive/klein/123.jpg",
   "preisSterne": 0
  },
  {
@@ -1625,14 +1661,12 @@
   "kategorie": "Blumen",
   "bereich": "Blumen",
   "zeichenstil": "Foto",
-  "malstil": "mosaik",
-  "stilName": "Mosaik",
+  "malstil": "gemalt",
+  "ansicht": "echt",
+  "stilName": "Foto",
   "datei": "motive/124.jpg?v=1f06dc70",
-  "vorschau": "motive/stil/124.jpg",
-  "preisSterne": 20,
-  "stufenAus": [
-   "wenig"
-  ]
+  "vorschau": "motive/klein/124.jpg",
+  "preisSterne": 20
  },
  {
   "id": "125",
@@ -1640,14 +1674,12 @@
   "kategorie": "Blumen",
   "bereich": "Blumen",
   "zeichenstil": "Foto",
-  "malstil": "lowpoly",
-  "stilName": "Dreiecke",
+  "malstil": "gemalt",
+  "ansicht": "echt",
+  "stilName": "Foto",
   "datei": "motive/125.jpg?v=9b5d128c",
-  "vorschau": "motive/stil/125.jpg",
-  "preisSterne": 30,
-  "stufenAus": [
-   "wenig"
-  ]
+  "vorschau": "motive/klein/125.jpg",
+  "preisSterne": 30
  },
  {
   "id": "126",
@@ -1656,9 +1688,10 @@
   "bereich": "Blumen",
   "zeichenstil": "Foto",
   "malstil": "gemalt",
-  "stilName": "Gemalt",
+  "ansicht": "echt",
+  "stilName": "Foto",
   "datei": "motive/126.jpg?v=d1a2616d",
-  "vorschau": "motive/stil/126.jpg",
+  "vorschau": "motive/klein/126.jpg",
   "preisSterne": 40
  },
  {
@@ -1667,14 +1700,12 @@
   "kategorie": "Blumen",
   "bereich": "Blumen",
   "zeichenstil": "Foto",
-  "malstil": "mosaik",
-  "stilName": "Mosaik",
+  "malstil": "gemalt",
+  "ansicht": "echt",
+  "stilName": "Foto",
   "datei": "motive/127.jpg?v=fb70c157",
-  "vorschau": "motive/stil/127.jpg",
-  "preisSterne": 50,
-  "stufenAus": [
-   "wenig"
-  ]
+  "vorschau": "motive/klein/127.jpg",
+  "preisSterne": 50
  },
  {
   "id": "128",
@@ -1682,14 +1713,12 @@
   "kategorie": "Blumen",
   "bereich": "Blumen",
   "zeichenstil": "Foto",
-  "malstil": "lowpoly",
-  "stilName": "Dreiecke",
+  "malstil": "gemalt",
+  "ansicht": "echt",
+  "stilName": "Foto",
   "datei": "motive/128.jpg?v=87a39d51",
-  "vorschau": "motive/stil/128.jpg",
-  "preisSterne": 60,
-  "stufenAus": [
-   "wenig"
-  ]
+  "vorschau": "motive/klein/128.jpg",
+  "preisSterne": 60
  },
  {
   "id": "129",
@@ -1698,10 +1727,11 @@
   "bereich": "Blumen",
   "zeichenstil": "Foto",
   "malstil": "gemalt",
-  "stilName": "Gemalt",
+  "ansicht": "echt",
+  "stilName": "Foto",
   "datei": "motive/129.jpg?v=e5181a04",
-  "vorschau": "motive/stil/129.jpg",
-  "preisSterne": 70
+  "vorschau": "motive/klein/129.jpg",
+  "preisSterne": 60
  },
  {
   "id": "130",
@@ -1710,10 +1740,11 @@
   "bereich": "Blumen",
   "zeichenstil": "Foto",
   "malstil": "mosaik",
+  "ansicht": "flach",
   "stilName": "Mosaik",
   "datei": "motive/130.jpg?v=93e2407f",
   "vorschau": "motive/stil/130.jpg",
-  "preisSterne": 80,
+  "preisSterne": 60,
   "stufenAus": [
    "wenig"
   ]
@@ -1725,10 +1756,11 @@
   "bereich": "Blumen",
   "zeichenstil": "Foto",
   "malstil": "gemalt",
-  "stilName": "Gemalt",
+  "ansicht": "echt",
+  "stilName": "Foto",
   "datei": "motive/131.jpg?v=8545f2fe",
-  "vorschau": "motive/stil/131.jpg",
-  "preisSterne": 90
+  "vorschau": "motive/klein/131.jpg",
+  "preisSterne": 60
  },
  {
   "id": "132",
@@ -1737,10 +1769,11 @@
   "bereich": "Blumen",
   "zeichenstil": "Foto",
   "malstil": "gemalt",
-  "stilName": "Gemalt",
+  "ansicht": "flach",
+  "stilName": "Farbflächen",
   "datei": "motive/132.jpg?v=99f8ff2b",
   "vorschau": "motive/stil/132.jpg",
-  "preisSterne": 100
+  "preisSterne": 60
  },
  {
   "id": "133",
@@ -1748,11 +1781,12 @@
   "kategorie": "Insekten",
   "bereich": "Insekten & Schmetterlinge",
   "zeichenstil": "Foto",
-  "malstil": "pixel",
-  "stilName": "Kästchen",
+  "malstil": "mosaik",
+  "ansicht": "flach",
+  "stilName": "Mosaik",
   "datei": "motive/133.jpg?v=97b587e5",
   "vorschau": "motive/stil/133.jpg",
-  "preisSterne": 120,
+  "preisSterne": 60,
   "stufenAus": [
    "wenig"
   ]
@@ -1763,11 +1797,15 @@
   "kategorie": "Insekten",
   "bereich": "Insekten & Schmetterlinge",
   "zeichenstil": "Foto",
-  "malstil": "gemalt",
-  "stilName": "Gemalt",
+  "malstil": "lowpoly",
+  "ansicht": "flach",
+  "stilName": "Dreiecke",
   "datei": "motive/134.jpg?v=985fee89",
   "vorschau": "motive/stil/134.jpg",
-  "preisSterne": 120
+  "preisSterne": 60,
+  "stufenAus": [
+   "wenig"
+  ]
  },
  {
   "id": "135",
@@ -1776,10 +1814,11 @@
   "bereich": "Insekten & Schmetterlinge",
   "zeichenstil": "Foto",
   "malstil": "gemalt",
-  "stilName": "Gemalt",
+  "ansicht": "echt",
+  "stilName": "Foto",
   "datei": "motive/135.jpg?v=b9b8042e",
-  "vorschau": "motive/stil/135.jpg",
-  "preisSterne": 120
+  "vorschau": "motive/klein/135.jpg",
+  "preisSterne": 60
  },
  {
   "id": "136",
@@ -1787,14 +1826,12 @@
   "kategorie": "Insekten",
   "bereich": "Insekten & Schmetterlinge",
   "zeichenstil": "Foto",
-  "malstil": "pixel",
-  "stilName": "Kästchen",
+  "malstil": "gemalt",
+  "ansicht": "echt",
+  "stilName": "Foto",
   "datei": "motive/136.jpg?v=c3f93c4f",
-  "vorschau": "motive/stil/136.jpg",
-  "preisSterne": 120,
-  "stufenAus": [
-   "wenig"
-  ]
+  "vorschau": "motive/klein/136.jpg",
+  "preisSterne": 60
  },
  {
   "id": "137",
@@ -1802,11 +1839,15 @@
   "kategorie": "Insekten",
   "bereich": "Insekten & Schmetterlinge",
   "zeichenstil": "Foto",
-  "malstil": "gemalt",
-  "stilName": "Gemalt",
+  "malstil": "pixel",
+  "ansicht": "flach",
+  "stilName": "Kästchen",
   "datei": "motive/137.jpg?v=f8e78665",
   "vorschau": "motive/stil/137.jpg",
-  "preisSterne": 120
+  "preisSterne": 60,
+  "stufenAus": [
+   "wenig"
+  ]
  },
  {
   "id": "138",
@@ -1815,10 +1856,11 @@
   "bereich": "Insekten & Schmetterlinge",
   "zeichenstil": "Foto",
   "malstil": "gemalt",
-  "stilName": "Gemalt",
+  "ansicht": "echt",
+  "stilName": "Foto",
   "datei": "motive/138.jpg?v=ccd87391",
-  "vorschau": "motive/stil/138.jpg",
-  "preisSterne": 120
+  "vorschau": "motive/klein/138.jpg",
+  "preisSterne": 60
  },
  {
   "id": "139",
@@ -1826,14 +1868,12 @@
   "kategorie": "Insekten",
   "bereich": "Insekten & Schmetterlinge",
   "zeichenstil": "Foto",
-  "malstil": "pixel",
-  "stilName": "Kästchen",
+  "malstil": "gemalt",
+  "ansicht": "echt",
+  "stilName": "Foto",
   "datei": "motive/139.jpg?v=e6d727c4",
-  "vorschau": "motive/stil/139.jpg",
-  "preisSterne": 120,
-  "stufenAus": [
-   "wenig"
-  ]
+  "vorschau": "motive/klein/139.jpg",
+  "preisSterne": 60
  },
  {
   "id": "140",
@@ -1842,10 +1882,11 @@
   "bereich": "Insekten & Schmetterlinge",
   "zeichenstil": "Foto",
   "malstil": "gemalt",
-  "stilName": "Gemalt",
+  "ansicht": "echt",
+  "stilName": "Foto",
   "datei": "motive/140.jpg?v=44b782fc",
-  "vorschau": "motive/stil/140.jpg",
-  "preisSterne": 120
+  "vorschau": "motive/klein/140.jpg",
+  "preisSterne": 60
  },
  {
   "id": "141",
@@ -1854,10 +1895,11 @@
   "bereich": "Insekten & Schmetterlinge",
   "zeichenstil": "Foto",
   "malstil": "gemalt",
-  "stilName": "Gemalt",
+  "ansicht": "echt",
+  "stilName": "Foto",
   "datei": "motive/141.jpg?v=7cdf6924",
-  "vorschau": "motive/stil/141.jpg",
-  "preisSterne": 120
+  "vorschau": "motive/klein/141.jpg",
+  "preisSterne": 60
  },
  {
   "id": "142",
@@ -1866,10 +1908,11 @@
   "bereich": "Insekten & Schmetterlinge",
   "zeichenstil": "Foto",
   "malstil": "lowpoly",
+  "ansicht": "flach",
   "stilName": "Dreiecke",
   "datei": "motive/142.jpg?v=7e3f05bd",
   "vorschau": "motive/stil/142.jpg",
-  "preisSterne": 120,
+  "preisSterne": 60,
   "stufenAus": [
    "wenig"
   ]
@@ -1881,9 +1924,10 @@
   "bereich": "Dinosaurier",
   "zeichenstil": "Foto",
   "malstil": "gemalt",
-  "stilName": "Gemalt",
+  "ansicht": "echt",
+  "stilName": "Foto",
   "datei": "motive/143.jpg?v=1ff95415",
-  "vorschau": "motive/stil/143.jpg",
+  "vorschau": "motive/klein/143.jpg",
   "preisSterne": 0
  },
  {
@@ -1892,14 +1936,12 @@
   "kategorie": "Dinos",
   "bereich": "Dinosaurier",
   "zeichenstil": "Foto",
-  "malstil": "mosaik",
-  "stilName": "Mosaik",
+  "malstil": "gemalt",
+  "ansicht": "echt",
+  "stilName": "Foto",
   "datei": "motive/144.jpg?v=4863e9cb",
-  "vorschau": "motive/stil/144.jpg",
-  "preisSterne": 0,
-  "stufenAus": [
-   "wenig"
-  ]
+  "vorschau": "motive/klein/144.jpg",
+  "preisSterne": 0
  },
  {
   "id": "145",
@@ -1907,14 +1949,12 @@
   "kategorie": "Dinos",
   "bereich": "Dinosaurier",
   "zeichenstil": "Foto",
-  "malstil": "lowpoly",
-  "stilName": "Dreiecke",
+  "malstil": "gemalt",
+  "ansicht": "echt",
+  "stilName": "Foto",
   "datei": "motive/145.jpg?v=825672f2",
-  "vorschau": "motive/stil/145.jpg",
-  "preisSterne": 0,
-  "stufenAus": [
-   "wenig"
-  ]
+  "vorschau": "motive/klein/145.jpg",
+  "preisSterne": 0
  },
  {
   "id": "146",
@@ -1923,9 +1963,10 @@
   "bereich": "Dinosaurier",
   "zeichenstil": "Foto",
   "malstil": "gemalt",
-  "stilName": "Gemalt",
+  "ansicht": "echt",
+  "stilName": "Foto",
   "datei": "motive/146.jpg?v=bd71664c",
-  "vorschau": "motive/stil/146.jpg",
+  "vorschau": "motive/klein/146.jpg",
   "preisSterne": 20
  },
  {
@@ -1934,14 +1975,12 @@
   "kategorie": "Dinos",
   "bereich": "Dinosaurier",
   "zeichenstil": "Foto",
-  "malstil": "mosaik",
-  "stilName": "Mosaik",
+  "malstil": "gemalt",
+  "ansicht": "echt",
+  "stilName": "Foto",
   "datei": "motive/147.jpg?v=b3ae9924",
-  "vorschau": "motive/stil/147.jpg",
-  "preisSterne": 30,
-  "stufenAus": [
-   "wenig"
-  ]
+  "vorschau": "motive/klein/147.jpg",
+  "preisSterne": 30
  },
  {
   "id": "148",
@@ -1949,14 +1988,12 @@
   "kategorie": "Dinos",
   "bereich": "Dinosaurier",
   "zeichenstil": "Foto",
-  "malstil": "lowpoly",
-  "stilName": "Dreiecke",
+  "malstil": "gemalt",
+  "ansicht": "flach",
+  "stilName": "Farbflächen",
   "datei": "motive/148.jpg?v=821d25a0",
   "vorschau": "motive/stil/148.jpg",
-  "preisSterne": 40,
-  "stufenAus": [
-   "wenig"
-  ]
+  "preisSterne": 40
  },
  {
   "id": "149",
@@ -1965,9 +2002,10 @@
   "bereich": "Dinosaurier",
   "zeichenstil": "Foto",
   "malstil": "gemalt",
-  "stilName": "Gemalt",
+  "ansicht": "echt",
+  "stilName": "Foto",
   "datei": "motive/149.jpg?v=25ef8446",
-  "vorschau": "motive/stil/149.jpg",
+  "vorschau": "motive/klein/149.jpg",
   "preisSterne": 50
  },
  {
@@ -1976,8 +2014,9 @@
   "kategorie": "Dinos",
   "bereich": "Dinosaurier",
   "zeichenstil": "Foto",
-  "malstil": "mosaik",
-  "stilName": "Mosaik",
+  "malstil": "lowpoly",
+  "ansicht": "flach",
+  "stilName": "Dreiecke",
   "datei": "motive/150.jpg?v=01b7cc98",
   "vorschau": "motive/stil/150.jpg",
   "preisSterne": 60,
@@ -1992,9 +2031,10 @@
   "bereich": "Orte & Landschaften",
   "zeichenstil": "Foto",
   "malstil": "gemalt",
-  "stilName": "Gemalt",
+  "ansicht": "echt",
+  "stilName": "Foto",
   "datei": "motive/151.jpg?v=a47608f0",
-  "vorschau": "motive/stil/151.jpg",
+  "vorschau": "motive/klein/151.jpg",
   "preisSterne": 0
  },
  {
@@ -2004,9 +2044,10 @@
   "bereich": "Orte & Landschaften",
   "zeichenstil": "Foto",
   "malstil": "gemalt",
-  "stilName": "Gemalt",
+  "ansicht": "echt",
+  "stilName": "Foto",
   "datei": "motive/152.jpg?v=c6aa222d",
-  "vorschau": "motive/stil/152.jpg",
+  "vorschau": "motive/klein/152.jpg",
   "preisSterne": 0
  },
  {
@@ -2015,14 +2056,12 @@
   "kategorie": "Orte",
   "bereich": "Orte & Landschaften",
   "zeichenstil": "Foto",
-  "malstil": "pixel",
-  "stilName": "Kästchen",
+  "malstil": "gemalt",
+  "ansicht": "echt",
+  "stilName": "Foto",
   "datei": "motive/153.jpg?v=6095a0fb",
-  "vorschau": "motive/stil/153.jpg",
-  "preisSterne": 0,
-  "stufenAus": [
-   "wenig"
-  ]
+  "vorschau": "motive/klein/153.jpg",
+  "preisSterne": 0
  },
  {
   "id": "154",
@@ -2031,9 +2070,10 @@
   "bereich": "Orte & Landschaften",
   "zeichenstil": "Foto",
   "malstil": "gemalt",
-  "stilName": "Gemalt",
+  "ansicht": "echt",
+  "stilName": "Foto",
   "datei": "motive/154.jpg?v=d339f99b",
-  "vorschau": "motive/stil/154.jpg",
+  "vorschau": "motive/klein/154.jpg",
   "preisSterne": 20
  },
  {
@@ -2043,9 +2083,10 @@
   "bereich": "Orte & Landschaften",
   "zeichenstil": "Foto",
   "malstil": "gemalt",
-  "stilName": "Gemalt",
+  "ansicht": "echt",
+  "stilName": "Foto",
   "datei": "motive/155.jpg?v=210596d2",
-  "vorschau": "motive/stil/155.jpg",
+  "vorschau": "motive/klein/155.jpg",
   "preisSterne": 30
  },
  {
@@ -2054,14 +2095,12 @@
   "kategorie": "Orte",
   "bereich": "Orte & Landschaften",
   "zeichenstil": "Foto",
-  "malstil": "pixel",
-  "stilName": "Kästchen",
+  "malstil": "gemalt",
+  "ansicht": "echt",
+  "stilName": "Foto",
   "datei": "motive/156.jpg?v=1d24bbe7",
-  "vorschau": "motive/stil/156.jpg",
-  "preisSterne": 40,
-  "stufenAus": [
-   "wenig"
-  ]
+  "vorschau": "motive/klein/156.jpg",
+  "preisSterne": 40
  },
  {
   "id": "157",
@@ -2070,9 +2109,10 @@
   "bereich": "Orte & Landschaften",
   "zeichenstil": "Foto",
   "malstil": "gemalt",
-  "stilName": "Gemalt",
+  "ansicht": "echt",
+  "stilName": "Foto",
   "datei": "motive/157.jpg?v=6e03bba7",
-  "vorschau": "motive/stil/157.jpg",
+  "vorschau": "motive/klein/157.jpg",
   "preisSterne": 50
  },
  {
@@ -2081,11 +2121,15 @@
   "kategorie": "Orte",
   "bereich": "Orte & Landschaften",
   "zeichenstil": "Foto",
-  "malstil": "gemalt",
-  "stilName": "Gemalt",
+  "malstil": "lowpoly",
+  "ansicht": "flach",
+  "stilName": "Dreiecke",
   "datei": "motive/158.jpg?v=1675714d",
   "vorschau": "motive/stil/158.jpg",
-  "preisSterne": 60
+  "preisSterne": 60,
+  "stufenAus": [
+   "wenig"
+  ]
  },
  {
   "id": "159",
@@ -2093,14 +2137,12 @@
   "kategorie": "Orte",
   "bereich": "Orte & Landschaften",
   "zeichenstil": "Foto",
-  "malstil": "pixel",
-  "stilName": "Kästchen",
+  "malstil": "gemalt",
+  "ansicht": "flach",
+  "stilName": "Farbflächen",
   "datei": "motive/159.jpg?v=e3a471ce",
   "vorschau": "motive/stil/159.jpg",
-  "preisSterne": 70,
-  "stufenAus": [
-   "wenig"
-  ]
+  "preisSterne": 60
  },
  {
   "id": "160",
@@ -2109,10 +2151,11 @@
   "bereich": "Orte & Landschaften",
   "zeichenstil": "Foto",
   "malstil": "gemalt",
-  "stilName": "Gemalt",
+  "ansicht": "echt",
+  "stilName": "Foto",
   "datei": "motive/160.jpg?v=7fd2f513",
-  "vorschau": "motive/stil/160.jpg",
-  "preisSterne": 80
+  "vorschau": "motive/klein/160.jpg",
+  "preisSterne": 60
  },
  {
   "id": "161",
@@ -2121,10 +2164,11 @@
   "bereich": "Orte & Landschaften",
   "zeichenstil": "Foto",
   "malstil": "gemalt",
-  "stilName": "Gemalt",
+  "ansicht": "echt",
+  "stilName": "Foto",
   "datei": "motive/161.jpg?v=a4ae007c",
-  "vorschau": "motive/stil/161.jpg",
-  "preisSterne": 90
+  "vorschau": "motive/klein/161.jpg",
+  "preisSterne": 60
  },
  {
   "id": "162",
@@ -2132,14 +2176,12 @@
   "kategorie": "Orte",
   "bereich": "Orte & Landschaften",
   "zeichenstil": "Foto",
-  "malstil": "lowpoly",
-  "stilName": "Dreiecke",
+  "malstil": "gemalt",
+  "ansicht": "echt",
+  "stilName": "Foto",
   "datei": "motive/162.jpg?v=b2324bd6",
-  "vorschau": "motive/stil/162.jpg",
-  "preisSterne": 100,
-  "stufenAus": [
-   "wenig"
-  ]
+  "vorschau": "motive/klein/162.jpg",
+  "preisSterne": 60
  },
  {
   "id": "163",
@@ -2148,9 +2190,10 @@
   "bereich": "Fahrzeuge",
   "zeichenstil": "Foto",
   "malstil": "gemalt",
-  "stilName": "Gemalt",
+  "ansicht": "echt",
+  "stilName": "Foto",
   "datei": "motive/163.jpg?v=b86bb1ba",
-  "vorschau": "motive/stil/163.jpg",
+  "vorschau": "motive/klein/163.jpg",
   "preisSterne": 0
  },
  {
@@ -2159,14 +2202,12 @@
   "kategorie": "Fahrzeuge",
   "bereich": "Fahrzeuge",
   "zeichenstil": "Foto",
-  "malstil": "mosaik",
-  "stilName": "Mosaik",
+  "malstil": "gemalt",
+  "ansicht": "echt",
+  "stilName": "Foto",
   "datei": "motive/164.jpg?v=5d870e3d",
-  "vorschau": "motive/stil/164.jpg",
-  "preisSterne": 0,
-  "stufenAus": [
-   "wenig"
-  ]
+  "vorschau": "motive/klein/164.jpg",
+  "preisSterne": 0
  },
  {
   "id": "165",
@@ -2174,14 +2215,12 @@
   "kategorie": "Fahrzeuge",
   "bereich": "Fahrzeuge",
   "zeichenstil": "Foto",
-  "malstil": "lowpoly",
-  "stilName": "Dreiecke",
+  "malstil": "gemalt",
+  "ansicht": "echt",
+  "stilName": "Foto",
   "datei": "motive/165.jpg?v=6b858731",
-  "vorschau": "motive/stil/165.jpg",
-  "preisSterne": 0,
-  "stufenAus": [
-   "wenig"
-  ]
+  "vorschau": "motive/klein/165.jpg",
+  "preisSterne": 0
  },
  {
   "id": "166",
@@ -2190,9 +2229,10 @@
   "bereich": "Fahrzeuge",
   "zeichenstil": "Foto",
   "malstil": "gemalt",
-  "stilName": "Gemalt",
+  "ansicht": "echt",
+  "stilName": "Foto",
   "datei": "motive/166.jpg?v=e43b5c85",
-  "vorschau": "motive/stil/166.jpg",
+  "vorschau": "motive/klein/166.jpg",
   "preisSterne": 20
  },
  {
@@ -2201,14 +2241,12 @@
   "kategorie": "Fahrzeuge",
   "bereich": "Fahrzeuge",
   "zeichenstil": "Foto",
-  "malstil": "mosaik",
-  "stilName": "Mosaik",
+  "malstil": "gemalt",
+  "ansicht": "echt",
+  "stilName": "Foto",
   "datei": "motive/167.jpg?v=6d2c8b56",
-  "vorschau": "motive/stil/167.jpg",
-  "preisSterne": 30,
-  "stufenAus": [
-   "wenig"
-  ]
+  "vorschau": "motive/klein/167.jpg",
+  "preisSterne": 30
  },
  {
   "id": "168",
@@ -2216,11 +2254,15 @@
   "kategorie": "Fahrzeuge",
   "bereich": "Fahrzeuge",
   "zeichenstil": "Foto",
-  "malstil": "lowpoly",
-  "stilName": "Dreiecke",
+  "malstil": "mosaik",
+  "ansicht": "flach",
+  "stilName": "Mosaik",
   "datei": "motive/168.jpg?v=fd5c46ff",
   "vorschau": "motive/stil/168.jpg",
-  "preisSterne": 40
+  "preisSterne": 40,
+  "stufenAus": [
+   "wenig"
+  ]
  },
  {
   "id": "169",
@@ -2229,9 +2271,10 @@
   "bereich": "Fahrzeuge",
   "zeichenstil": "Foto",
   "malstil": "gemalt",
-  "stilName": "Gemalt",
+  "ansicht": "echt",
+  "stilName": "Foto",
   "datei": "motive/169.jpg?v=81d443a1",
-  "vorschau": "motive/stil/169.jpg",
+  "vorschau": "motive/klein/169.jpg",
   "preisSterne": 50
  },
  {
@@ -2240,8 +2283,9 @@
   "kategorie": "Fahrzeuge",
   "bereich": "Fahrzeuge",
   "zeichenstil": "Foto",
-  "malstil": "mosaik",
-  "stilName": "Mosaik",
+  "malstil": "lowpoly",
+  "ansicht": "flach",
+  "stilName": "Dreiecke",
   "datei": "motive/170.jpg?v=9fdb5dea",
   "vorschau": "motive/stil/170.jpg",
   "preisSterne": 60,
@@ -2256,9 +2300,10 @@
   "bereich": "Weltall",
   "zeichenstil": "Foto",
   "malstil": "gemalt",
-  "stilName": "Gemalt",
+  "ansicht": "echt",
+  "stilName": "Foto",
   "datei": "motive/171.jpg?v=019e53e8",
-  "vorschau": "motive/stil/171.jpg",
+  "vorschau": "motive/klein/171.jpg",
   "preisSterne": 0
  },
  {
@@ -2268,9 +2313,10 @@
   "bereich": "Weltall",
   "zeichenstil": "Foto",
   "malstil": "gemalt",
-  "stilName": "Gemalt",
+  "ansicht": "echt",
+  "stilName": "Foto",
   "datei": "motive/172.jpg?v=cdd4b5cc",
-  "vorschau": "motive/stil/172.jpg",
+  "vorschau": "motive/klein/172.jpg",
   "preisSterne": 0
  },
  {
@@ -2279,10 +2325,11 @@
   "kategorie": "Weltall",
   "bereich": "Weltall",
   "zeichenstil": "Foto",
-  "malstil": "pixel",
-  "stilName": "Kästchen",
+  "malstil": "gemalt",
+  "ansicht": "echt",
+  "stilName": "Foto",
   "datei": "motive/173.jpg?v=c3a9f93a",
-  "vorschau": "motive/stil/173.jpg",
+  "vorschau": "motive/klein/173.jpg",
   "preisSterne": 0
  },
  {
@@ -2292,9 +2339,10 @@
   "bereich": "Weltall",
   "zeichenstil": "Foto",
   "malstil": "gemalt",
-  "stilName": "Gemalt",
+  "ansicht": "echt",
+  "stilName": "Foto",
   "datei": "motive/174.jpg?v=c4be7680",
-  "vorschau": "motive/stil/174.jpg",
+  "vorschau": "motive/klein/174.jpg",
   "preisSterne": 20
  },
  {
@@ -2304,9 +2352,10 @@
   "bereich": "Weltall",
   "zeichenstil": "Foto",
   "malstil": "gemalt",
-  "stilName": "Gemalt",
+  "ansicht": "echt",
+  "stilName": "Foto",
   "datei": "motive/175.jpg?v=230664f2",
-  "vorschau": "motive/stil/175.jpg",
+  "vorschau": "motive/klein/175.jpg",
   "preisSterne": 30
  },
  {
@@ -2315,14 +2364,12 @@
   "kategorie": "Essen",
   "bereich": "Essen & Süßes",
   "zeichenstil": "Foto",
-  "malstil": "pixel",
-  "stilName": "Kästchen",
+  "malstil": "gemalt",
+  "ansicht": "echt",
+  "stilName": "Foto",
   "datei": "motive/176.jpg?v=74fc79a0",
-  "vorschau": "motive/stil/176.jpg",
-  "preisSterne": 0,
-  "stufenAus": [
-   "wenig"
-  ]
+  "vorschau": "motive/klein/176.jpg",
+  "preisSterne": 0
  },
  {
   "id": "177",
@@ -2331,9 +2378,10 @@
   "bereich": "Essen & Süßes",
   "zeichenstil": "Foto",
   "malstil": "gemalt",
-  "stilName": "Gemalt",
+  "ansicht": "echt",
+  "stilName": "Foto",
   "datei": "motive/177.jpg?v=c332cb69",
-  "vorschau": "motive/stil/177.jpg",
+  "vorschau": "motive/klein/177.jpg",
   "preisSterne": 0
  },
  {
@@ -2343,9 +2391,10 @@
   "bereich": "Essen & Süßes",
   "zeichenstil": "Foto",
   "malstil": "gemalt",
-  "stilName": "Gemalt",
+  "ansicht": "echt",
+  "stilName": "Foto",
   "datei": "motive/178.jpg?v=fc2bc518",
-  "vorschau": "motive/stil/178.jpg",
+  "vorschau": "motive/klein/178.jpg",
   "preisSterne": 0
  },
  {
@@ -2354,14 +2403,12 @@
   "kategorie": "Essen",
   "bereich": "Essen & Süßes",
   "zeichenstil": "Foto",
-  "malstil": "pixel",
-  "stilName": "Kästchen",
+  "malstil": "gemalt",
+  "ansicht": "echt",
+  "stilName": "Foto",
   "datei": "motive/179.jpg?v=0251fe39",
-  "vorschau": "motive/stil/179.jpg",
-  "preisSterne": 20,
-  "stufenAus": [
-   "wenig"
-  ]
+  "vorschau": "motive/klein/179.jpg",
+  "preisSterne": 20
  },
  {
   "id": "180",
@@ -2370,9 +2417,10 @@
   "bereich": "Essen & Süßes",
   "zeichenstil": "Foto",
   "malstil": "gemalt",
-  "stilName": "Gemalt",
+  "ansicht": "echt",
+  "stilName": "Foto",
   "datei": "motive/180.jpg?v=e370ad83",
-  "vorschau": "motive/stil/180.jpg",
+  "vorschau": "motive/klein/180.jpg",
   "preisSterne": 30
  },
  {
@@ -2381,11 +2429,15 @@
   "kategorie": "Essen",
   "bereich": "Essen & Süßes",
   "zeichenstil": "Foto",
-  "malstil": "gemalt",
-  "stilName": "Gemalt",
+  "malstil": "lowpoly",
+  "ansicht": "flach",
+  "stilName": "Dreiecke",
   "datei": "motive/181.jpg?v=fa495065",
   "vorschau": "motive/stil/181.jpg",
-  "preisSterne": 40
+  "preisSterne": 40,
+  "stufenAus": [
+   "wenig"
+  ]
  },
  {
   "id": "182",
@@ -2393,14 +2445,12 @@
   "kategorie": "Essen",
   "bereich": "Essen & Süßes",
   "zeichenstil": "Foto",
-  "malstil": "lowpoly",
-  "stilName": "Dreiecke",
+  "malstil": "gemalt",
+  "ansicht": "echt",
+  "stilName": "Foto",
   "datei": "motive/182.jpg?v=75436924",
-  "vorschau": "motive/stil/182.jpg",
-  "preisSterne": 50,
-  "stufenAus": [
-   "wenig"
-  ]
+  "vorschau": "motive/klein/182.jpg",
+  "preisSterne": 50
  },
  {
   "id": "183",
@@ -2409,9 +2459,10 @@
   "bereich": "Essen & Süßes",
   "zeichenstil": "Foto",
   "malstil": "gemalt",
-  "stilName": "Gemalt",
+  "ansicht": "echt",
+  "stilName": "Foto",
   "datei": "motive/183.jpg?v=ce74f5a5",
-  "vorschau": "motive/stil/183.jpg",
+  "vorschau": "motive/klein/183.jpg",
   "preisSterne": 60
  },
  {
@@ -2420,14 +2471,12 @@
   "kategorie": "Feste",
   "bereich": "Feiertage",
   "zeichenstil": "Foto",
-  "malstil": "mosaik",
-  "stilName": "Mosaik",
+  "malstil": "gemalt",
+  "ansicht": "echt",
+  "stilName": "Foto",
   "datei": "motive/184.jpg?v=9bd4b136",
-  "vorschau": "motive/stil/184.jpg",
-  "preisSterne": 0,
-  "stufenAus": [
-   "wenig"
-  ]
+  "vorschau": "motive/klein/184.jpg",
+  "preisSterne": 0
  },
  {
   "id": "185",
@@ -2435,14 +2484,12 @@
   "kategorie": "Feste",
   "bereich": "Feiertage",
   "zeichenstil": "Foto",
-  "malstil": "lowpoly",
-  "stilName": "Dreiecke",
+  "malstil": "gemalt",
+  "ansicht": "echt",
+  "stilName": "Foto",
   "datei": "motive/185.jpg?v=26ed3841",
-  "vorschau": "motive/stil/185.jpg",
-  "preisSterne": 0,
-  "stufenAus": [
-   "wenig"
-  ]
+  "vorschau": "motive/klein/185.jpg",
+  "preisSterne": 0
  },
  {
   "id": "186",
@@ -2451,9 +2498,10 @@
   "bereich": "Feiertage",
   "zeichenstil": "Foto",
   "malstil": "gemalt",
-  "stilName": "Gemalt",
+  "ansicht": "echt",
+  "stilName": "Foto",
   "datei": "motive/186.jpg?v=4d904fac",
-  "vorschau": "motive/stil/186.jpg",
+  "vorschau": "motive/klein/186.jpg",
   "preisSterne": 0
  },
  {
@@ -2462,14 +2510,12 @@
   "kategorie": "Feste",
   "bereich": "Feiertage",
   "zeichenstil": "Foto",
-  "malstil": "mosaik",
-  "stilName": "Mosaik",
+  "malstil": "gemalt",
+  "ansicht": "echt",
+  "stilName": "Foto",
   "datei": "motive/187.jpg?v=368ee17f",
-  "vorschau": "motive/stil/187.jpg",
-  "preisSterne": 20,
-  "stufenAus": [
-   "wenig"
-  ]
+  "vorschau": "motive/klein/187.jpg",
+  "preisSterne": 20
  },
  {
   "id": "188",
@@ -2477,14 +2523,12 @@
   "kategorie": "Feste",
   "bereich": "Feiertage",
   "zeichenstil": "Foto",
-  "malstil": "lowpoly",
-  "stilName": "Dreiecke",
+  "malstil": "gemalt",
+  "ansicht": "echt",
+  "stilName": "Foto",
   "datei": "motive/188.jpg?v=cec92c0c",
-  "vorschau": "motive/stil/188.jpg",
-  "preisSterne": 30,
-  "stufenAus": [
-   "wenig"
-  ]
+  "vorschau": "motive/klein/188.jpg",
+  "preisSterne": 30
  },
  {
   "id": "189",
@@ -2492,11 +2536,15 @@
   "kategorie": "Feste",
   "bereich": "Feiertage",
   "zeichenstil": "Foto",
-  "malstil": "gemalt",
-  "stilName": "Gemalt",
+  "malstil": "lowpoly",
+  "ansicht": "flach",
+  "stilName": "Dreiecke",
   "datei": "motive/189.jpg?v=9e58186b",
   "vorschau": "motive/stil/189.jpg",
-  "preisSterne": 40
+  "preisSterne": 40,
+  "stufenAus": [
+   "wenig"
+  ]
  },
  {
   "id": "190",
@@ -2504,8 +2552,9 @@
   "kategorie": "Feste",
   "bereich": "Feiertage",
   "zeichenstil": "Foto",
-  "malstil": "mosaik",
-  "stilName": "Mosaik",
+  "malstil": "pixel",
+  "ansicht": "flach",
+  "stilName": "Kästchen",
   "datei": "motive/190.jpg?v=d537e39d",
   "vorschau": "motive/stil/190.jpg",
   "preisSterne": 50,
@@ -2520,9 +2569,10 @@
   "bereich": "Feiertage",
   "zeichenstil": "Foto",
   "malstil": "gemalt",
-  "stilName": "Gemalt",
+  "ansicht": "echt",
+  "stilName": "Foto",
   "datei": "motive/191.jpg?v=ad7494d1",
-  "vorschau": "motive/stil/191.jpg",
+  "vorschau": "motive/klein/191.jpg",
   "preisSterne": 60
  },
  {
@@ -2532,10 +2582,11 @@
   "bereich": "Feiertage",
   "zeichenstil": "Foto",
   "malstil": "gemalt",
-  "stilName": "Gemalt",
+  "ansicht": "echt",
+  "stilName": "Foto",
   "datei": "motive/192.jpg?v=e33512a0",
-  "vorschau": "motive/stil/192.jpg",
-  "preisSterne": 70
+  "vorschau": "motive/klein/192.jpg",
+  "preisSterne": 60
  },
  {
   "id": "193",
@@ -2544,9 +2595,10 @@
   "bereich": "Mandalas & Muster",
   "zeichenstil": "Mandala",
   "malstil": "gemalt",
+  "ansicht": "echt",
   "stilName": "Muster",
   "datei": "motive/193.jpg?v=2f980c21",
-  "vorschau": "motive/stil/193.jpg",
+  "vorschau": "motive/klein/193.jpg",
   "preisSterne": 0
  },
  {
@@ -2556,9 +2608,10 @@
   "bereich": "Mandalas & Muster",
   "zeichenstil": "Mandala",
   "malstil": "gemalt",
+  "ansicht": "echt",
   "stilName": "Muster",
   "datei": "motive/194.jpg?v=f6e287ca",
-  "vorschau": "motive/stil/194.jpg",
+  "vorschau": "motive/klein/194.jpg",
   "preisSterne": 0
  },
  {
@@ -2568,9 +2621,10 @@
   "bereich": "Mandalas & Muster",
   "zeichenstil": "Mandala",
   "malstil": "gemalt",
+  "ansicht": "echt",
   "stilName": "Muster",
   "datei": "motive/195.jpg?v=f0da3986",
-  "vorschau": "motive/stil/195.jpg",
+  "vorschau": "motive/klein/195.jpg",
   "preisSterne": 0
  },
  {
@@ -2580,7 +2634,8 @@
   "bereich": "Mandalas & Muster",
   "zeichenstil": "Mandala",
   "malstil": "gemalt",
-  "stilName": "Muster",
+  "ansicht": "flach",
+  "stilName": "Farbflächen",
   "datei": "motive/196.jpg?v=85e786fa",
   "vorschau": "motive/stil/196.jpg",
   "preisSterne": 20
@@ -2592,9 +2647,10 @@
   "bereich": "Mandalas & Muster",
   "zeichenstil": "Muster",
   "malstil": "gemalt",
+  "ansicht": "echt",
   "stilName": "Muster",
   "datei": "motive/197.jpg?v=7d80428f",
-  "vorschau": "motive/stil/197.jpg",
+  "vorschau": "motive/klein/197.jpg",
   "preisSterne": 30
  },
  {
@@ -2604,9 +2660,10 @@
   "bereich": "Mandalas & Muster",
   "zeichenstil": "Muster",
   "malstil": "gemalt",
+  "ansicht": "echt",
   "stilName": "Muster",
   "datei": "motive/198.jpg?v=ae205113",
-  "vorschau": "motive/stil/198.jpg",
+  "vorschau": "motive/klein/198.jpg",
   "preisSterne": 40
  },
  {
@@ -2616,7 +2673,8 @@
   "bereich": "Mandalas & Muster",
   "zeichenstil": "Muster",
   "malstil": "gemalt",
-  "stilName": "Muster",
+  "ansicht": "flach",
+  "stilName": "Farbflächen",
   "datei": "motive/199.jpg?v=4c686075",
   "vorschau": "motive/stil/199.jpg",
   "preisSterne": 50
@@ -2628,9 +2686,10 @@
   "bereich": "Mandalas & Muster",
   "zeichenstil": "Muster",
   "malstil": "gemalt",
+  "ansicht": "echt",
   "stilName": "Muster",
   "datei": "motive/200.jpg?v=f7e12289",
-  "vorschau": "motive/stil/200.jpg",
+  "vorschau": "motive/klein/200.jpg",
   "preisSterne": 60
  },
  {
@@ -2640,10 +2699,11 @@
   "bereich": "Comic",
   "zeichenstil": "Comic",
   "malstil": "gemalt",
-  "stilName": "Comic",
+  "ansicht": "flach",
+  "stilName": "Farbflächen",
   "datei": "motive/201.jpg?v=d0af35c2",
   "vorschau": "motive/stil/201.jpg",
-  "preisSterne": 120
+  "preisSterne": 60
  },
  {
   "id": "202",
@@ -2652,10 +2712,11 @@
   "bereich": "Comic",
   "zeichenstil": "Comic",
   "malstil": "gemalt",
+  "ansicht": "echt",
   "stilName": "Comic",
   "datei": "motive/202.jpg?v=fe17e327",
-  "vorschau": "motive/stil/202.jpg",
-  "preisSterne": 120
+  "vorschau": "motive/klein/202.jpg",
+  "preisSterne": 60
  },
  {
   "id": "203",
@@ -2664,10 +2725,11 @@
   "bereich": "Comic",
   "zeichenstil": "Comic",
   "malstil": "gemalt",
-  "stilName": "Comic",
+  "ansicht": "flach",
+  "stilName": "Farbflächen",
   "datei": "motive/203.jpg?v=9397bba5",
   "vorschau": "motive/stil/203.jpg",
-  "preisSterne": 120
+  "preisSterne": 60
  },
  {
   "id": "204",
@@ -2676,10 +2738,11 @@
   "bereich": "Comic",
   "zeichenstil": "Comic",
   "malstil": "gemalt",
+  "ansicht": "echt",
   "stilName": "Comic",
   "datei": "motive/204.jpg?v=410f83c4",
-  "vorschau": "motive/stil/204.jpg",
-  "preisSterne": 120
+  "vorschau": "motive/klein/204.jpg",
+  "preisSterne": 60
  },
  {
   "id": "205",
@@ -2688,10 +2751,11 @@
   "bereich": "Comic",
   "zeichenstil": "Comic",
   "malstil": "gemalt",
+  "ansicht": "echt",
   "stilName": "Comic",
   "datei": "motive/205.jpg?v=0e038e2c",
-  "vorschau": "motive/stil/205.jpg",
-  "preisSterne": 120
+  "vorschau": "motive/klein/205.jpg",
+  "preisSterne": 60
  },
  {
   "id": "206",
@@ -2700,7 +2764,8 @@
   "bereich": "Comic",
   "zeichenstil": "Comic",
   "malstil": "gemalt",
-  "stilName": "Comic",
+  "ansicht": "flach",
+  "stilName": "Farbflächen",
   "datei": "motive/206.jpg?v=025a440f",
   "vorschau": "motive/stil/206.jpg",
   "preisSterne": 40
@@ -2712,10 +2777,11 @@
   "bereich": "Comic",
   "zeichenstil": "Comic",
   "malstil": "gemalt",
+  "ansicht": "echt",
   "stilName": "Comic",
   "datei": "motive/207.jpg?v=ff465c31",
-  "vorschau": "motive/stil/207.jpg",
-  "preisSterne": 70
+  "vorschau": "motive/klein/207.jpg",
+  "preisSterne": 60
  },
  {
   "id": "208",
@@ -2724,10 +2790,11 @@
   "bereich": "Comic",
   "zeichenstil": "Comic",
   "malstil": "gemalt",
+  "ansicht": "echt",
   "stilName": "Comic",
   "datei": "motive/208.jpg?v=b0c2edba",
-  "vorschau": "motive/stil/208.jpg",
-  "preisSterne": 120
+  "vorschau": "motive/klein/208.jpg",
+  "preisSterne": 60
  },
  {
   "id": "209",
@@ -2736,10 +2803,11 @@
   "bereich": "Comic",
   "zeichenstil": "Comic",
   "malstil": "gemalt",
+  "ansicht": "echt",
   "stilName": "Comic",
   "datei": "motive/209.jpg?v=02091bb0",
-  "vorschau": "motive/stil/209.jpg",
-  "preisSterne": 120
+  "vorschau": "motive/klein/209.jpg",
+  "preisSterne": 60
  },
  {
   "id": "210",
@@ -2748,10 +2816,11 @@
   "bereich": "Comic",
   "zeichenstil": "Comic",
   "malstil": "gemalt",
-  "stilName": "Comic",
+  "ansicht": "flach",
+  "stilName": "Farbflächen",
   "datei": "motive/210.jpg?v=6a0c0a77",
   "vorschau": "motive/stil/210.jpg",
-  "preisSterne": 120
+  "preisSterne": 60
  },
  {
   "id": "211",
@@ -2759,11 +2828,12 @@
   "kategorie": "Tiere",
   "bereich": "Kinderbuch",
   "zeichenstil": "Kinderbuch",
-  "malstil": "mosaik",
-  "stilName": "Mosaik",
+  "malstil": "lowpoly",
+  "ansicht": "flach",
+  "stilName": "Dreiecke",
   "datei": "motive/211.jpg?v=d94e3d55",
   "vorschau": "motive/stil/211.jpg",
-  "preisSterne": 120,
+  "preisSterne": 60,
   "stufenAus": [
    "wenig"
   ]
@@ -2775,10 +2845,11 @@
   "bereich": "Kinderbuch",
   "zeichenstil": "Kinderbuch",
   "malstil": "gemalt",
+  "ansicht": "echt",
   "stilName": "Kinderbuch",
   "datei": "motive/212.jpg?v=b4ff4c8b",
-  "vorschau": "motive/stil/212.jpg",
-  "preisSterne": 120
+  "vorschau": "motive/klein/212.jpg",
+  "preisSterne": 60
  },
  {
   "id": "213",
@@ -2786,11 +2857,15 @@
   "kategorie": "Tiere",
   "bereich": "Kinderbuch",
   "zeichenstil": "Kinderbuch",
-  "malstil": "gemalt",
-  "stilName": "Kinderbuch",
+  "malstil": "mosaik",
+  "ansicht": "flach",
+  "stilName": "Mosaik",
   "datei": "motive/213.jpg?v=b3451cb5",
   "vorschau": "motive/stil/213.jpg",
-  "preisSterne": 120
+  "preisSterne": 60,
+  "stufenAus": [
+   "wenig"
+  ]
  },
  {
   "id": "214",
@@ -2798,14 +2873,12 @@
   "kategorie": "Tiere",
   "bereich": "Kinderbuch",
   "zeichenstil": "Kinderbuch",
-  "malstil": "mosaik",
-  "stilName": "Mosaik",
+  "malstil": "gemalt",
+  "ansicht": "echt",
+  "stilName": "Kinderbuch",
   "datei": "motive/214.jpg?v=4f77e166",
-  "vorschau": "motive/stil/214.jpg",
-  "preisSterne": 120,
-  "stufenAus": [
-   "wenig"
-  ]
+  "vorschau": "motive/klein/214.jpg",
+  "preisSterne": 60
  },
  {
   "id": "215",
@@ -2814,10 +2887,11 @@
   "bereich": "Kinderbuch",
   "zeichenstil": "Kinderbuch",
   "malstil": "gemalt",
+  "ansicht": "echt",
   "stilName": "Kinderbuch",
   "datei": "motive/215.jpg?v=9f52eeb4",
-  "vorschau": "motive/stil/215.jpg",
-  "preisSterne": 120
+  "vorschau": "motive/klein/215.jpg",
+  "preisSterne": 60
  },
  {
   "id": "216",
@@ -2826,10 +2900,11 @@
   "bereich": "Kinderbuch",
   "zeichenstil": "Kinderbuch",
   "malstil": "gemalt",
+  "ansicht": "echt",
   "stilName": "Kinderbuch",
   "datei": "motive/216.jpg?v=d2d34a62",
-  "vorschau": "motive/stil/216.jpg",
-  "preisSterne": 120
+  "vorschau": "motive/klein/216.jpg",
+  "preisSterne": 60
  },
  {
   "id": "217",
@@ -2837,11 +2912,12 @@
   "kategorie": "Orte",
   "bereich": "Kinderbuch",
   "zeichenstil": "Kinderbuch",
-  "malstil": "mosaik",
-  "stilName": "Mosaik",
+  "malstil": "pixel",
+  "ansicht": "flach",
+  "stilName": "Kästchen",
   "datei": "motive/217.jpg?v=ccc693cd",
   "vorschau": "motive/stil/217.jpg",
-  "preisSterne": 110,
+  "preisSterne": 60,
   "stufenAus": [
    "wenig"
   ]
@@ -2853,10 +2929,11 @@
   "bereich": "Kinderbuch",
   "zeichenstil": "Kinderbuch",
   "malstil": "gemalt",
+  "ansicht": "echt",
   "stilName": "Kinderbuch",
   "datei": "motive/218.jpg?v=0f388209",
-  "vorschau": "motive/stil/218.jpg",
-  "preisSterne": 120
+  "vorschau": "motive/klein/218.jpg",
+  "preisSterne": 60
  },
  {
   "id": "219",
@@ -2865,10 +2942,11 @@
   "bereich": "Kinderbuch",
   "zeichenstil": "Kinderbuch",
   "malstil": "gemalt",
+  "ansicht": "echt",
   "stilName": "Kinderbuch",
   "datei": "motive/219.jpg?v=108c1761",
-  "vorschau": "motive/stil/219.jpg",
-  "preisSterne": 120
+  "vorschau": "motive/klein/219.jpg",
+  "preisSterne": 60
  },
  {
   "id": "220",
@@ -2877,10 +2955,11 @@
   "bereich": "Kinderbuch",
   "zeichenstil": "Kinderbuch",
   "malstil": "gemalt",
+  "ansicht": "echt",
   "stilName": "Kinderbuch",
   "datei": "motive/220.jpg?v=42ec1785",
-  "vorschau": "motive/stil/220.jpg",
-  "preisSterne": 120
+  "vorschau": "motive/klein/220.jpg",
+  "preisSterne": 60
  },
  {
   "id": "221",
@@ -2889,10 +2968,11 @@
   "bereich": "Aquarell",
   "zeichenstil": "Aquarell",
   "malstil": "gemalt",
+  "ansicht": "echt",
   "stilName": "Wasserfarben",
   "datei": "motive/221.jpg?v=0283a845",
-  "vorschau": "motive/stil/221.jpg",
-  "preisSterne": 120
+  "vorschau": "motive/klein/221.jpg",
+  "preisSterne": 60
  },
  {
   "id": "222",
@@ -2900,11 +2980,15 @@
   "kategorie": "Orte",
   "bereich": "Aquarell",
   "zeichenstil": "Aquarell",
-  "malstil": "gemalt",
-  "stilName": "Wasserfarben",
+  "malstil": "pixel",
+  "ansicht": "flach",
+  "stilName": "Kästchen",
   "datei": "motive/222.jpg?v=0ca5ccff",
   "vorschau": "motive/stil/222.jpg",
-  "preisSterne": 120
+  "preisSterne": 60,
+  "stufenAus": [
+   "wenig"
+  ]
  },
  {
   "id": "223",
@@ -2913,10 +2997,11 @@
   "bereich": "Aquarell",
   "zeichenstil": "Aquarell",
   "malstil": "gemalt",
+  "ansicht": "echt",
   "stilName": "Wasserfarben",
   "datei": "motive/223.jpg?v=3cd30cf0",
-  "vorschau": "motive/stil/223.jpg",
-  "preisSterne": 120
+  "vorschau": "motive/klein/223.jpg",
+  "preisSterne": 60
  },
  {
   "id": "224",
@@ -2925,10 +3010,11 @@
   "bereich": "Aquarell",
   "zeichenstil": "Aquarell",
   "malstil": "gemalt",
+  "ansicht": "echt",
   "stilName": "Wasserfarben",
   "datei": "motive/224.jpg?v=5cd402d1",
-  "vorschau": "motive/stil/224.jpg",
-  "preisSterne": 110
+  "vorschau": "motive/klein/224.jpg",
+  "preisSterne": 60
  },
  {
   "id": "225",
@@ -2936,11 +3022,15 @@
   "kategorie": "Tiere",
   "bereich": "Aquarell",
   "zeichenstil": "Aquarell",
-  "malstil": "gemalt",
-  "stilName": "Wasserfarben",
+  "malstil": "lowpoly",
+  "ansicht": "flach",
+  "stilName": "Dreiecke",
   "datei": "motive/225.jpg?v=06b48e92",
   "vorschau": "motive/stil/225.jpg",
-  "preisSterne": 120
+  "preisSterne": 60,
+  "stufenAus": [
+   "wenig"
+  ]
  },
  {
   "id": "226",
@@ -2949,10 +3039,11 @@
   "bereich": "Aquarell",
   "zeichenstil": "Aquarell",
   "malstil": "gemalt",
+  "ansicht": "echt",
   "stilName": "Wasserfarben",
   "datei": "motive/226.jpg?v=90dbee52",
-  "vorschau": "motive/stil/226.jpg",
-  "preisSterne": 120
+  "vorschau": "motive/klein/226.jpg",
+  "preisSterne": 60
  },
  {
   "id": "227",
@@ -2961,10 +3052,11 @@
   "bereich": "Aquarell",
   "zeichenstil": "Aquarell",
   "malstil": "gemalt",
+  "ansicht": "echt",
   "stilName": "Wasserfarben",
   "datei": "motive/227.jpg?v=ece44c0b",
-  "vorschau": "motive/stil/227.jpg",
-  "preisSterne": 120
+  "vorschau": "motive/klein/227.jpg",
+  "preisSterne": 60
  },
  {
   "id": "228",
@@ -2973,10 +3065,11 @@
   "bereich": "Aquarell",
   "zeichenstil": "Aquarell",
   "malstil": "gemalt",
+  "ansicht": "echt",
   "stilName": "Wasserfarben",
   "datei": "motive/228.jpg?v=85edc1e1",
-  "vorschau": "motive/stil/228.jpg",
-  "preisSterne": 120
+  "vorschau": "motive/klein/228.jpg",
+  "preisSterne": 60
  },
  {
   "id": "229",
@@ -2985,10 +3078,11 @@
   "bereich": "Aquarell",
   "zeichenstil": "Aquarell",
   "malstil": "gemalt",
+  "ansicht": "echt",
   "stilName": "Wasserfarben",
   "datei": "motive/229.jpg?v=84cc672f",
-  "vorschau": "motive/stil/229.jpg",
-  "preisSterne": 120
+  "vorschau": "motive/klein/229.jpg",
+  "preisSterne": 60
  },
  {
   "id": "230",
@@ -2996,11 +3090,15 @@
   "kategorie": "Orte",
   "bereich": "Aquarell",
   "zeichenstil": "Aquarell",
-  "malstil": "gemalt",
-  "stilName": "Wasserfarben",
+  "malstil": "mosaik",
+  "ansicht": "flach",
+  "stilName": "Mosaik",
   "datei": "motive/230.jpg?v=22e147e0",
   "vorschau": "motive/stil/230.jpg",
-  "preisSterne": 120
+  "preisSterne": 60,
+  "stufenAus": [
+   "wenig"
+  ]
  },
  {
   "id": "231",
@@ -3008,14 +3106,12 @@
   "kategorie": "Blumen",
   "bereich": "Ölgemälde",
   "zeichenstil": "Ölgemälde",
-  "malstil": "mosaik",
-  "stilName": "Mosaik",
+  "malstil": "gemalt",
+  "ansicht": "echt",
+  "stilName": "Gemalt",
   "datei": "motive/231.jpg?v=37b0ff56",
-  "vorschau": "motive/stil/231.jpg",
-  "preisSterne": 120,
-  "stufenAus": [
-   "wenig"
-  ]
+  "vorschau": "motive/klein/231.jpg",
+  "preisSterne": 60
  },
  {
   "id": "232",
@@ -3024,10 +3120,11 @@
   "bereich": "Ölgemälde",
   "zeichenstil": "Ölgemälde",
   "malstil": "gemalt",
-  "stilName": "Gemalt",
+  "ansicht": "flach",
+  "stilName": "Farbflächen",
   "datei": "motive/232.jpg?v=dfa944ac",
   "vorschau": "motive/stil/232.jpg",
-  "preisSterne": 70
+  "preisSterne": 60
  },
  {
   "id": "233",
@@ -3036,10 +3133,11 @@
   "bereich": "Ölgemälde",
   "zeichenstil": "Ölgemälde",
   "malstil": "gemalt",
+  "ansicht": "echt",
   "stilName": "Gemalt",
   "datei": "motive/233.jpg?v=656c418c",
-  "vorschau": "motive/stil/233.jpg",
-  "preisSterne": 120
+  "vorschau": "motive/klein/233.jpg",
+  "preisSterne": 60
  },
  {
   "id": "234",
@@ -3047,11 +3145,12 @@
   "kategorie": "Tiere",
   "bereich": "Ölgemälde",
   "zeichenstil": "Ölgemälde",
-  "malstil": "mosaik",
-  "stilName": "Mosaik",
+  "malstil": "lowpoly",
+  "ansicht": "flach",
+  "stilName": "Dreiecke",
   "datei": "motive/234.jpg?v=e2ec928d",
   "vorschau": "motive/stil/234.jpg",
-  "preisSterne": 120,
+  "preisSterne": 60,
   "stufenAus": [
    "wenig"
   ]
@@ -3063,10 +3162,11 @@
   "bereich": "Ölgemälde",
   "zeichenstil": "Ölgemälde",
   "malstil": "gemalt",
+  "ansicht": "echt",
   "stilName": "Gemalt",
   "datei": "motive/235.jpg?v=bed0f6c8",
-  "vorschau": "motive/stil/235.jpg",
-  "preisSterne": 120
+  "vorschau": "motive/klein/235.jpg",
+  "preisSterne": 60
  },
  {
   "id": "236",
@@ -3075,10 +3175,11 @@
   "bereich": "Ölgemälde",
   "zeichenstil": "Ölgemälde",
   "malstil": "gemalt",
-  "stilName": "Gemalt",
+  "ansicht": "flach",
+  "stilName": "Farbflächen",
   "datei": "motive/236.jpg?v=811bba8a",
   "vorschau": "motive/stil/236.jpg",
-  "preisSterne": 70
+  "preisSterne": 60
  },
  {
   "id": "237",
@@ -3086,14 +3187,12 @@
   "kategorie": "Orte",
   "bereich": "Ölgemälde",
   "zeichenstil": "Ölgemälde",
-  "malstil": "mosaik",
-  "stilName": "Mosaik",
+  "malstil": "gemalt",
+  "ansicht": "echt",
+  "stilName": "Gemalt",
   "datei": "motive/237.jpg?v=3451381b",
-  "vorschau": "motive/stil/237.jpg",
-  "preisSterne": 120,
-  "stufenAus": [
-   "wenig"
-  ]
+  "vorschau": "motive/klein/237.jpg",
+  "preisSterne": 60
  },
  {
   "id": "238",
@@ -3102,10 +3201,11 @@
   "bereich": "Ölgemälde",
   "zeichenstil": "Ölgemälde",
   "malstil": "gemalt",
+  "ansicht": "echt",
   "stilName": "Gemalt",
   "datei": "motive/238.jpg?v=07875b9c",
-  "vorschau": "motive/stil/238.jpg",
-  "preisSterne": 120
+  "vorschau": "motive/klein/238.jpg",
+  "preisSterne": 60
  },
  {
   "id": "239",
@@ -3114,10 +3214,11 @@
   "bereich": "Ölgemälde",
   "zeichenstil": "Ölgemälde",
   "malstil": "gemalt",
+  "ansicht": "echt",
   "stilName": "Gemalt",
   "datei": "motive/239.jpg?v=8e24ea3a",
-  "vorschau": "motive/stil/239.jpg",
-  "preisSterne": 120
+  "vorschau": "motive/klein/239.jpg",
+  "preisSterne": 60
  },
  {
   "id": "240",
@@ -3125,11 +3226,15 @@
   "kategorie": "Blumen",
   "bereich": "Ölgemälde",
   "zeichenstil": "Ölgemälde",
-  "malstil": "gemalt",
-  "stilName": "Gemalt",
+  "malstil": "lowpoly",
+  "ansicht": "flach",
+  "stilName": "Dreiecke",
   "datei": "motive/240.jpg?v=12c1c157",
   "vorschau": "motive/stil/240.jpg",
-  "preisSterne": 120
+  "preisSterne": 60,
+  "stufenAus": [
+   "wenig"
+  ]
  },
  {
   "id": "241",
@@ -3138,10 +3243,11 @@
   "bereich": "Kawaii",
   "zeichenstil": "Kawaii",
   "malstil": "gemalt",
-  "stilName": "Süß",
+  "ansicht": "flach",
+  "stilName": "Farbflächen",
   "datei": "motive/241.jpg?v=e0994285",
   "vorschau": "motive/stil/241.jpg",
-  "preisSterne": 120
+  "preisSterne": 60
  },
  {
   "id": "242",
@@ -3150,10 +3256,11 @@
   "bereich": "Kawaii",
   "zeichenstil": "Kawaii",
   "malstil": "gemalt",
+  "ansicht": "echt",
   "stilName": "Süß",
   "datei": "motive/242.jpg?v=8cf97d9f",
-  "vorschau": "motive/stil/242.jpg",
-  "preisSterne": 120
+  "vorschau": "motive/klein/242.jpg",
+  "preisSterne": 60
  },
  {
   "id": "243",
@@ -3162,10 +3269,11 @@
   "bereich": "Kawaii",
   "zeichenstil": "Kawaii",
   "malstil": "gemalt",
+  "ansicht": "echt",
   "stilName": "Süß",
   "datei": "motive/243.jpg?v=1ca24d4f",
-  "vorschau": "motive/stil/243.jpg",
-  "preisSterne": 120
+  "vorschau": "motive/klein/243.jpg",
+  "preisSterne": 60
  },
  {
   "id": "244",
@@ -3174,9 +3282,10 @@
   "bereich": "Kawaii",
   "zeichenstil": "Kawaii",
   "malstil": "gemalt",
+  "ansicht": "echt",
   "stilName": "Süß",
   "datei": "motive/244.jpg?v=710e7888",
-  "vorschau": "motive/stil/244.jpg",
+  "vorschau": "motive/klein/244.jpg",
   "preisSterne": 0
  },
  {
@@ -3186,10 +3295,11 @@
   "bereich": "Kawaii",
   "zeichenstil": "Kawaii",
   "malstil": "gemalt",
+  "ansicht": "echt",
   "stilName": "Süß",
   "datei": "motive/245.jpg?v=9f4cc4a2",
-  "vorschau": "motive/stil/245.jpg",
-  "preisSterne": 80
+  "vorschau": "motive/klein/245.jpg",
+  "preisSterne": 60
  },
  {
   "id": "246",
@@ -3198,10 +3308,11 @@
   "bereich": "Kawaii",
   "zeichenstil": "Kawaii",
   "malstil": "gemalt",
-  "stilName": "Süß",
+  "ansicht": "flach",
+  "stilName": "Farbflächen",
   "datei": "motive/246.jpg?v=60b10481",
   "vorschau": "motive/stil/246.jpg",
-  "preisSterne": 90
+  "preisSterne": 60
  },
  {
   "id": "247",
@@ -3210,10 +3321,11 @@
   "bereich": "Kawaii",
   "zeichenstil": "Kawaii",
   "malstil": "gemalt",
+  "ansicht": "echt",
   "stilName": "Süß",
   "datei": "motive/247.jpg?v=95ae1e00",
-  "vorschau": "motive/stil/247.jpg",
-  "preisSterne": 120
+  "vorschau": "motive/klein/247.jpg",
+  "preisSterne": 60
  },
  {
   "id": "248",
@@ -3222,10 +3334,11 @@
   "bereich": "Kawaii",
   "zeichenstil": "Kawaii",
   "malstil": "gemalt",
+  "ansicht": "echt",
   "stilName": "Süß",
   "datei": "motive/248.jpg?v=8fda6614",
-  "vorschau": "motive/stil/248.jpg",
-  "preisSterne": 120
+  "vorschau": "motive/klein/248.jpg",
+  "preisSterne": 60
  },
  {
   "id": "249",
@@ -3234,10 +3347,11 @@
   "bereich": "Kawaii",
   "zeichenstil": "Kawaii",
   "malstil": "gemalt",
+  "ansicht": "echt",
   "stilName": "Süß",
   "datei": "motive/249.jpg?v=4582cc74",
-  "vorschau": "motive/stil/249.jpg",
-  "preisSterne": 120
+  "vorschau": "motive/klein/249.jpg",
+  "preisSterne": 60
  },
  {
   "id": "250",
@@ -3246,10 +3360,11 @@
   "bereich": "Kawaii",
   "zeichenstil": "Kawaii",
   "malstil": "gemalt",
+  "ansicht": "echt",
   "stilName": "Süß",
   "datei": "motive/250.jpg?v=9267b238",
-  "vorschau": "motive/stil/250.jpg",
-  "preisSterne": 120
+  "vorschau": "motive/klein/250.jpg",
+  "preisSterne": 60
  },
  {
   "id": "251",
@@ -3258,10 +3373,11 @@
   "bereich": "Retro-Poster",
   "zeichenstil": "Retro-Poster",
   "malstil": "gemalt",
+  "ansicht": "echt",
   "stilName": "Plakat",
   "datei": "motive/251.jpg?v=b01a9e3a",
-  "vorschau": "motive/stil/251.jpg",
-  "preisSterne": 80
+  "vorschau": "motive/klein/251.jpg",
+  "preisSterne": 60
  },
  {
   "id": "252",
@@ -3270,10 +3386,11 @@
   "bereich": "Retro-Poster",
   "zeichenstil": "Retro-Poster",
   "malstil": "gemalt",
+  "ansicht": "echt",
   "stilName": "Plakat",
   "datei": "motive/252.jpg?v=1fe38289",
-  "vorschau": "motive/stil/252.jpg",
-  "preisSterne": 120
+  "vorschau": "motive/klein/252.jpg",
+  "preisSterne": 60
  },
  {
   "id": "254",
@@ -3282,10 +3399,11 @@
   "bereich": "Retro-Poster",
   "zeichenstil": "Retro-Poster",
   "malstil": "gemalt",
+  "ansicht": "echt",
   "stilName": "Plakat",
   "datei": "motive/254.jpg?v=373d2ccb",
-  "vorschau": "motive/stil/254.jpg",
-  "preisSterne": 80
+  "vorschau": "motive/klein/254.jpg",
+  "preisSterne": 60
  },
  {
   "id": "255",
@@ -3294,7 +3412,8 @@
   "bereich": "Retro-Poster",
   "zeichenstil": "Retro-Poster",
   "malstil": "gemalt",
-  "stilName": "Plakat",
+  "ansicht": "flach",
+  "stilName": "Farbflächen",
   "datei": "motive/255.jpg?v=31788caf",
   "vorschau": "motive/stil/255.jpg",
   "preisSterne": 50
@@ -3306,10 +3425,11 @@
   "bereich": "Retro-Poster",
   "zeichenstil": "Retro-Poster",
   "malstil": "gemalt",
+  "ansicht": "echt",
   "stilName": "Plakat",
   "datei": "motive/256.jpg?v=97edda14",
-  "vorschau": "motive/stil/256.jpg",
-  "preisSterne": 120
+  "vorschau": "motive/klein/256.jpg",
+  "preisSterne": 60
  },
  {
   "id": "257",
@@ -3318,10 +3438,11 @@
   "bereich": "Retro-Poster",
   "zeichenstil": "Retro-Poster",
   "malstil": "gemalt",
-  "stilName": "Plakat",
+  "ansicht": "flach",
+  "stilName": "Farbflächen",
   "datei": "motive/257.jpg?v=5e1c6828",
   "vorschau": "motive/stil/257.jpg",
-  "preisSterne": 120
+  "preisSterne": 60
  },
  {
   "id": "258",
@@ -3330,10 +3451,11 @@
   "bereich": "Retro-Poster",
   "zeichenstil": "Retro-Poster",
   "malstil": "gemalt",
-  "stilName": "Plakat",
+  "ansicht": "flach",
+  "stilName": "Farbflächen",
   "datei": "motive/258.jpg?v=bacacfc5",
   "vorschau": "motive/stil/258.jpg",
-  "preisSterne": 120
+  "preisSterne": 60
  },
  {
   "id": "259",
@@ -3342,10 +3464,11 @@
   "bereich": "Retro-Poster",
   "zeichenstil": "Retro-Poster",
   "malstil": "gemalt",
-  "stilName": "Plakat",
+  "ansicht": "flach",
+  "stilName": "Farbflächen",
   "datei": "motive/259.jpg?v=e135a41d",
   "vorschau": "motive/stil/259.jpg",
-  "preisSterne": 90
+  "preisSterne": 60
  },
  {
   "id": "260",
@@ -3354,10 +3477,11 @@
   "bereich": "Retro-Poster",
   "zeichenstil": "Retro-Poster",
   "malstil": "gemalt",
-  "stilName": "Plakat",
+  "ansicht": "flach",
+  "stilName": "Farbflächen",
   "datei": "motive/260.jpg?v=829acf7a",
   "vorschau": "motive/stil/260.jpg",
-  "preisSterne": 120
+  "preisSterne": 60
  },
  {
   "id": "261",
@@ -3366,10 +3490,11 @@
   "bereich": "Scherenschnitt",
   "zeichenstil": "Scherenschnitt",
   "malstil": "gemalt",
+  "ansicht": "echt",
   "stilName": "Papier",
   "datei": "motive/261.jpg?v=9df6725d",
-  "vorschau": "motive/stil/261.jpg",
-  "preisSterne": 120
+  "vorschau": "motive/klein/261.jpg",
+  "preisSterne": 60
  },
  {
   "id": "262",
@@ -3378,10 +3503,11 @@
   "bereich": "Scherenschnitt",
   "zeichenstil": "Scherenschnitt",
   "malstil": "gemalt",
+  "ansicht": "echt",
   "stilName": "Papier",
   "datei": "motive/262.jpg?v=76ba021d",
-  "vorschau": "motive/stil/262.jpg",
-  "preisSterne": 120
+  "vorschau": "motive/klein/262.jpg",
+  "preisSterne": 60
  },
  {
   "id": "263",
@@ -3390,10 +3516,11 @@
   "bereich": "Scherenschnitt",
   "zeichenstil": "Scherenschnitt",
   "malstil": "gemalt",
+  "ansicht": "echt",
   "stilName": "Papier",
   "datei": "motive/263.jpg?v=02054fc5",
-  "vorschau": "motive/stil/263.jpg",
-  "preisSterne": 120
+  "vorschau": "motive/klein/263.jpg",
+  "preisSterne": 60
  },
  {
   "id": "264",
@@ -3402,10 +3529,11 @@
   "bereich": "Scherenschnitt",
   "zeichenstil": "Scherenschnitt",
   "malstil": "gemalt",
+  "ansicht": "echt",
   "stilName": "Papier",
   "datei": "motive/264.jpg?v=e340591e",
-  "vorschau": "motive/stil/264.jpg",
-  "preisSterne": 120
+  "vorschau": "motive/klein/264.jpg",
+  "preisSterne": 60
  },
  {
   "id": "265",
@@ -3414,10 +3542,11 @@
   "bereich": "Scherenschnitt",
   "zeichenstil": "Scherenschnitt",
   "malstil": "gemalt",
+  "ansicht": "echt",
   "stilName": "Papier",
   "datei": "motive/265.jpg?v=65f849a0",
-  "vorschau": "motive/stil/265.jpg",
-  "preisSterne": 120
+  "vorschau": "motive/klein/265.jpg",
+  "preisSterne": 60
  },
  {
   "id": "266",
@@ -3426,10 +3555,11 @@
   "bereich": "Scherenschnitt",
   "zeichenstil": "Scherenschnitt",
   "malstil": "gemalt",
+  "ansicht": "echt",
   "stilName": "Papier",
   "datei": "motive/266.jpg?v=9d918c0d",
-  "vorschau": "motive/stil/266.jpg",
-  "preisSterne": 120
+  "vorschau": "motive/klein/266.jpg",
+  "preisSterne": 60
  },
  {
   "id": "267",
@@ -3438,10 +3568,11 @@
   "bereich": "Scherenschnitt",
   "zeichenstil": "Scherenschnitt",
   "malstil": "gemalt",
-  "stilName": "Papier",
+  "ansicht": "flach",
+  "stilName": "Farbflächen",
   "datei": "motive/267.jpg?v=b62d8df4",
   "vorschau": "motive/stil/267.jpg",
-  "preisSterne": 120
+  "preisSterne": 60
  },
  {
   "id": "268",
@@ -3450,10 +3581,11 @@
   "bereich": "Scherenschnitt",
   "zeichenstil": "Scherenschnitt",
   "malstil": "gemalt",
+  "ansicht": "echt",
   "stilName": "Papier",
   "datei": "motive/268.jpg?v=9dda872e",
-  "vorschau": "motive/stil/268.jpg",
-  "preisSterne": 120
+  "vorschau": "motive/klein/268.jpg",
+  "preisSterne": 60
  },
  {
   "id": "269",
@@ -3462,10 +3594,11 @@
   "bereich": "Scherenschnitt",
   "zeichenstil": "Scherenschnitt",
   "malstil": "gemalt",
+  "ansicht": "echt",
   "stilName": "Papier",
   "datei": "motive/269.jpg?v=e9716f39",
-  "vorschau": "motive/stil/269.jpg",
-  "preisSterne": 100
+  "vorschau": "motive/klein/269.jpg",
+  "preisSterne": 60
  },
  {
   "id": "270",
@@ -3474,10 +3607,11 @@
   "bereich": "Scherenschnitt",
   "zeichenstil": "Scherenschnitt",
   "malstil": "gemalt",
+  "ansicht": "echt",
   "stilName": "Papier",
   "datei": "motive/270.jpg?v=b5d67df9",
-  "vorschau": "motive/stil/270.jpg",
-  "preisSterne": 120
+  "vorschau": "motive/klein/270.jpg",
+  "preisSterne": 60
  },
  {
   "id": "271",
@@ -3486,10 +3620,11 @@
   "bereich": "Holzschnitt",
   "zeichenstil": "Holzschnitt",
   "malstil": "gemalt",
+  "ansicht": "echt",
   "stilName": "Stempel",
   "datei": "motive/271.jpg?v=e92a0ae4",
-  "vorschau": "motive/stil/271.jpg",
-  "preisSterne": 120
+  "vorschau": "motive/klein/271.jpg",
+  "preisSterne": 60
  },
  {
   "id": "272",
@@ -3498,10 +3633,11 @@
   "bereich": "Holzschnitt",
   "zeichenstil": "Holzschnitt",
   "malstil": "gemalt",
+  "ansicht": "echt",
   "stilName": "Stempel",
   "datei": "motive/272.jpg?v=624e906f",
-  "vorschau": "motive/stil/272.jpg",
-  "preisSterne": 120
+  "vorschau": "motive/klein/272.jpg",
+  "preisSterne": 60
  },
  {
   "id": "273",
@@ -3510,10 +3646,11 @@
   "bereich": "Holzschnitt",
   "zeichenstil": "Holzschnitt",
   "malstil": "gemalt",
+  "ansicht": "echt",
   "stilName": "Stempel",
   "datei": "motive/273.jpg?v=43c359ed",
-  "vorschau": "motive/stil/273.jpg",
-  "preisSterne": 120
+  "vorschau": "motive/klein/273.jpg",
+  "preisSterne": 60
  },
  {
   "id": "274",
@@ -3522,10 +3659,11 @@
   "bereich": "Holzschnitt",
   "zeichenstil": "Holzschnitt",
   "malstil": "gemalt",
+  "ansicht": "echt",
   "stilName": "Stempel",
   "datei": "motive/274.jpg?v=8abaf43a",
-  "vorschau": "motive/stil/274.jpg",
-  "preisSterne": 120
+  "vorschau": "motive/klein/274.jpg",
+  "preisSterne": 60
  },
  {
   "id": "275",
@@ -3534,10 +3672,11 @@
   "bereich": "Holzschnitt",
   "zeichenstil": "Holzschnitt",
   "malstil": "gemalt",
+  "ansicht": "echt",
   "stilName": "Stempel",
   "datei": "motive/275.jpg?v=a83fe5e6",
-  "vorschau": "motive/stil/275.jpg",
-  "preisSterne": 120
+  "vorschau": "motive/klein/275.jpg",
+  "preisSterne": 60
  },
  {
   "id": "276",
@@ -3546,10 +3685,11 @@
   "bereich": "Holzschnitt",
   "zeichenstil": "Holzschnitt",
   "malstil": "gemalt",
+  "ansicht": "echt",
   "stilName": "Stempel",
   "datei": "motive/276.jpg?v=20a10702",
-  "vorschau": "motive/stil/276.jpg",
-  "preisSterne": 120
+  "vorschau": "motive/klein/276.jpg",
+  "preisSterne": 60
  },
  {
   "id": "277",
@@ -3558,10 +3698,11 @@
   "bereich": "Holzschnitt",
   "zeichenstil": "Holzschnitt",
   "malstil": "gemalt",
+  "ansicht": "echt",
   "stilName": "Stempel",
   "datei": "motive/277.jpg?v=d1f81b2d",
-  "vorschau": "motive/stil/277.jpg",
-  "preisSterne": 120
+  "vorschau": "motive/klein/277.jpg",
+  "preisSterne": 60
  },
  {
   "id": "278",
@@ -3570,10 +3711,11 @@
   "bereich": "Holzschnitt",
   "zeichenstil": "Holzschnitt",
   "malstil": "gemalt",
+  "ansicht": "echt",
   "stilName": "Stempel",
   "datei": "motive/278.jpg?v=3f8ac0ea",
-  "vorschau": "motive/stil/278.jpg",
-  "preisSterne": 120
+  "vorschau": "motive/klein/278.jpg",
+  "preisSterne": 60
  },
  {
   "id": "279",
@@ -3582,10 +3724,11 @@
   "bereich": "Holzschnitt",
   "zeichenstil": "Holzschnitt",
   "malstil": "gemalt",
-  "stilName": "Stempel",
+  "ansicht": "flach",
+  "stilName": "Farbflächen",
   "datei": "motive/279.jpg?v=e7bf11c9",
   "vorschau": "motive/stil/279.jpg",
-  "preisSterne": 120
+  "preisSterne": 60
  },
  {
   "id": "280",
@@ -3594,10 +3737,11 @@
   "bereich": "Holzschnitt",
   "zeichenstil": "Holzschnitt",
   "malstil": "gemalt",
-  "stilName": "Stempel",
+  "ansicht": "flach",
+  "stilName": "Farbflächen",
   "datei": "motive/280.jpg?v=b3d8038b",
   "vorschau": "motive/stil/280.jpg",
-  "preisSterne": 120
+  "preisSterne": 60
  },
  {
   "id": "281",
@@ -3606,10 +3750,11 @@
   "bereich": "Pop-Art",
   "zeichenstil": "Pop-Art",
   "malstil": "gemalt",
-  "stilName": "Knallbunt",
+  "ansicht": "flach",
+  "stilName": "Farbflächen",
   "datei": "motive/281.jpg?v=ed40eec2",
   "vorschau": "motive/stil/281.jpg",
-  "preisSterne": 120
+  "preisSterne": 60
  },
  {
   "id": "282",
@@ -3618,10 +3763,11 @@
   "bereich": "Pop-Art",
   "zeichenstil": "Pop-Art",
   "malstil": "gemalt",
-  "stilName": "Knallbunt",
+  "ansicht": "flach",
+  "stilName": "Farbflächen",
   "datei": "motive/282.jpg?v=438fb307",
   "vorschau": "motive/stil/282.jpg",
-  "preisSterne": 120
+  "preisSterne": 60
  },
  {
   "id": "283",
@@ -3630,10 +3776,11 @@
   "bereich": "Pop-Art",
   "zeichenstil": "Pop-Art",
   "malstil": "gemalt",
+  "ansicht": "echt",
   "stilName": "Knallbunt",
   "datei": "motive/283.jpg?v=24a73a73",
-  "vorschau": "motive/stil/283.jpg",
-  "preisSterne": 100
+  "vorschau": "motive/klein/283.jpg",
+  "preisSterne": 60
  },
  {
   "id": "284",
@@ -3642,10 +3789,11 @@
   "bereich": "Pop-Art",
   "zeichenstil": "Pop-Art",
   "malstil": "gemalt",
-  "stilName": "Knallbunt",
+  "ansicht": "flach",
+  "stilName": "Farbflächen",
   "datei": "motive/284.jpg?v=e44fc173",
   "vorschau": "motive/stil/284.jpg",
-  "preisSterne": 110
+  "preisSterne": 60
  },
  {
   "id": "285",
@@ -3654,10 +3802,11 @@
   "bereich": "Pop-Art",
   "zeichenstil": "Pop-Art",
   "malstil": "gemalt",
+  "ansicht": "echt",
   "stilName": "Knallbunt",
   "datei": "motive/285.jpg?v=97cfabc8",
-  "vorschau": "motive/stil/285.jpg",
-  "preisSterne": 120
+  "vorschau": "motive/klein/285.jpg",
+  "preisSterne": 60
  },
  {
   "id": "286",
@@ -3666,10 +3815,11 @@
   "bereich": "Pop-Art",
   "zeichenstil": "Pop-Art",
   "malstil": "gemalt",
+  "ansicht": "echt",
   "stilName": "Knallbunt",
   "datei": "motive/286.jpg?v=e5de8c6a",
-  "vorschau": "motive/stil/286.jpg",
-  "preisSterne": 120
+  "vorschau": "motive/klein/286.jpg",
+  "preisSterne": 60
  },
  {
   "id": "287",
@@ -3678,10 +3828,11 @@
   "bereich": "Pop-Art",
   "zeichenstil": "Pop-Art",
   "malstil": "gemalt",
+  "ansicht": "echt",
   "stilName": "Knallbunt",
   "datei": "motive/287.jpg?v=0f5b3856",
-  "vorschau": "motive/stil/287.jpg",
-  "preisSterne": 120
+  "vorschau": "motive/klein/287.jpg",
+  "preisSterne": 60
  },
  {
   "id": "288",
@@ -3690,10 +3841,11 @@
   "bereich": "Pop-Art",
   "zeichenstil": "Pop-Art",
   "malstil": "gemalt",
+  "ansicht": "echt",
   "stilName": "Knallbunt",
   "datei": "motive/288.jpg?v=942e3afe",
-  "vorschau": "motive/stil/288.jpg",
-  "preisSterne": 120
+  "vorschau": "motive/klein/288.jpg",
+  "preisSterne": 60
  },
  {
   "id": "289",
@@ -3702,9 +3854,10 @@
   "bereich": "Pop-Art",
   "zeichenstil": "Pop-Art",
   "malstil": "gemalt",
+  "ansicht": "echt",
   "stilName": "Knallbunt",
   "datei": "motive/289.jpg?v=7cddb732",
-  "vorschau": "motive/stil/289.jpg",
+  "vorschau": "motive/klein/289.jpg",
   "preisSterne": 0
  },
  {
@@ -3714,10 +3867,11 @@
   "bereich": "Pop-Art",
   "zeichenstil": "Pop-Art",
   "malstil": "gemalt",
+  "ansicht": "echt",
   "stilName": "Knallbunt",
   "datei": "motive/290.jpg?v=cc595d36",
-  "vorschau": "motive/stil/290.jpg",
-  "preisSterne": 120
+  "vorschau": "motive/klein/290.jpg",
+  "preisSterne": 60
  },
  {
   "id": "291",
@@ -3726,10 +3880,11 @@
   "bereich": "Glasfenster",
   "zeichenstil": "Glasfenster",
   "malstil": "gemalt",
-  "stilName": "Glasfenster",
+  "ansicht": "flach",
+  "stilName": "Farbflächen",
   "datei": "motive/291.jpg?v=eb066ce0",
   "vorschau": "motive/stil/291.jpg",
-  "preisSterne": 120
+  "preisSterne": 60
  },
  {
   "id": "292",
@@ -3738,10 +3893,11 @@
   "bereich": "Glasfenster",
   "zeichenstil": "Glasfenster",
   "malstil": "gemalt",
-  "stilName": "Glasfenster",
+  "ansicht": "flach",
+  "stilName": "Farbflächen",
   "datei": "motive/292.jpg?v=76fb290c",
   "vorschau": "motive/stil/292.jpg",
-  "preisSterne": 120
+  "preisSterne": 60
  },
  {
   "id": "293",
@@ -3750,10 +3906,11 @@
   "bereich": "Glasfenster",
   "zeichenstil": "Glasfenster",
   "malstil": "gemalt",
+  "ansicht": "echt",
   "stilName": "Glasfenster",
   "datei": "motive/293.jpg?v=16bf55ef",
-  "vorschau": "motive/stil/293.jpg",
-  "preisSterne": 120
+  "vorschau": "motive/klein/293.jpg",
+  "preisSterne": 60
  },
  {
   "id": "294",
@@ -3762,9 +3919,10 @@
   "bereich": "Glasfenster",
   "zeichenstil": "Glasfenster",
   "malstil": "gemalt",
+  "ansicht": "echt",
   "stilName": "Glasfenster",
   "datei": "motive/294.jpg?v=092518b8",
-  "vorschau": "motive/stil/294.jpg",
+  "vorschau": "motive/klein/294.jpg",
   "preisSterne": 0
  },
  {
@@ -3774,10 +3932,11 @@
   "bereich": "Glasfenster",
   "zeichenstil": "Glasfenster",
   "malstil": "gemalt",
-  "stilName": "Glasfenster",
+  "ansicht": "flach",
+  "stilName": "Farbflächen",
   "datei": "motive/295.jpg?v=972f1adc",
   "vorschau": "motive/stil/295.jpg",
-  "preisSterne": 120
+  "preisSterne": 60
  },
  {
   "id": "296",
@@ -3786,10 +3945,11 @@
   "bereich": "Glasfenster",
   "zeichenstil": "Glasfenster",
   "malstil": "gemalt",
+  "ansicht": "echt",
   "stilName": "Glasfenster",
   "datei": "motive/296.jpg?v=65fec0bb",
-  "vorschau": "motive/stil/296.jpg",
-  "preisSterne": 70
+  "vorschau": "motive/klein/296.jpg",
+  "preisSterne": 60
  },
  {
   "id": "297",
@@ -3798,10 +3958,11 @@
   "bereich": "Glasfenster",
   "zeichenstil": "Glasfenster",
   "malstil": "gemalt",
+  "ansicht": "echt",
   "stilName": "Glasfenster",
   "datei": "motive/297.jpg?v=490f6fa2",
-  "vorschau": "motive/stil/297.jpg",
-  "preisSterne": 120
+  "vorschau": "motive/klein/297.jpg",
+  "preisSterne": 60
  },
  {
   "id": "298",
@@ -3810,10 +3971,11 @@
   "bereich": "Glasfenster",
   "zeichenstil": "Glasfenster",
   "malstil": "gemalt",
-  "stilName": "Glasfenster",
+  "ansicht": "flach",
+  "stilName": "Farbflächen",
   "datei": "motive/298.jpg?v=1f0e673e",
   "vorschau": "motive/stil/298.jpg",
-  "preisSterne": 120
+  "preisSterne": 60
  },
  {
   "id": "299",
@@ -3822,10 +3984,11 @@
   "bereich": "Glasfenster",
   "zeichenstil": "Glasfenster",
   "malstil": "gemalt",
-  "stilName": "Glasfenster",
+  "ansicht": "flach",
+  "stilName": "Farbflächen",
   "datei": "motive/299.jpg?v=76a74a41",
   "vorschau": "motive/stil/299.jpg",
-  "preisSterne": 120
+  "preisSterne": 60
  },
  {
   "id": "300",
@@ -3834,9 +3997,10 @@
   "bereich": "Glasfenster",
   "zeichenstil": "Glasfenster",
   "malstil": "gemalt",
+  "ansicht": "echt",
   "stilName": "Glasfenster",
   "datei": "motive/300.jpg?v=5a40e4a4",
-  "vorschau": "motive/stil/300.jpg",
-  "preisSterne": 120
+  "vorschau": "motive/klein/300.jpg",
+  "preisSterne": 60
  }
 ]
