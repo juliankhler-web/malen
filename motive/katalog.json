@@ -5334,5 +5334,18 @@
   "stufenAus": [
    "wenig"
   ]
+ },
+ {
+  "id": "401",
+  "titel": "Idas Reise",
+  "kategorie": "Dinos",
+  "bereich": "Comic",
+  "zeichenstil": "Comic",
+  "malstil": "gemalt",
+  "ansicht": "flach",
+  "stilName": "Farbflächen",
+  "datei": "motive/401.jpg?v=ae171d0a",
+  "vorschau": "motive/stil/401.jpg",
+  "preisSterne": 60
  }
 ]
